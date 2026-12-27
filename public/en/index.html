@@ -16,14 +16,16 @@
     <meta property="og:url" content="https://pulse-hub.cloud.run/en/" />
     <meta property="og:title" content="Pulse Hub — A spatial desktop canvas for multi-agent orchestration" />
     <meta property="og:description" content="Open-source spatial desktop canvas to orchestrate local AI coding agents (Claude Code, Codex, Antigravity, OpenCode, DSH) with versioned canvas deliverables, Living Graph 2.0, 19 built-in widgets, 32 MCP tools, and 0 FPS idle efficiency." />
-    <meta property="og:image" content="https://pulse-hub.cloud.run/assets/theme-obsidian.png" />
+    <meta property="og:image" content="https://pulse-hub.cloud.run/assets/og-cover.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:locale:alternate" content="zh_CN" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Pulse Hub — A spatial desktop canvas for multi-agent orchestration" />
     <meta name="twitter:description" content="Open-source spatial desktop canvas to orchestrate local AI coding agents (Claude Code, Codex, Antigravity, OpenCode, DSH) with versioned canvas deliverables, Living Graph 2.0, 19 built-in widgets, 32 MCP tools, and 0 FPS idle efficiency." />
-    <meta name="twitter:image" content="https://pulse-hub.cloud.run/assets/theme-obsidian.png" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Pulse Hub","description":"Open-source spatial desktop canvas to orchestrate local AI coding agents (Claude Code, Codex, Antigravity, OpenCode, DSH) with versioned canvas deliverables, Living Graph 2.0, 19 built-in widgets, 32 MCP tools, and 0 FPS idle efficiency.","url":"https://pulse-hub.cloud.run/en/","applicationCategory":"DeveloperApplication","operatingSystem":"macOS, Windows, Linux","softwareVersion":"0.1.27","license":"https://opensource.org/licenses/MIT","downloadUrl":"https://github.com/One-h/pulse-hub/releases/tag/v0.1.27","codeRepository":"https://github.com/One-h/pulse-hub","screenshot":"https://pulse-hub.cloud.run/assets/theme-obsidian.png","image":"https://pulse-hub.cloud.run/assets/icon.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"inLanguage":"en","sameAs":["https://github.com/One-h/pulse-hub","https://github.com/One-h/pulse-hub-site"]}</script>
+    <meta name="twitter:image" content="https://pulse-hub.cloud.run/assets/og-cover.png" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Pulse Hub","description":"Open-source spatial desktop canvas to orchestrate local AI coding agents (Claude Code, Codex, Antigravity, OpenCode, DSH) with versioned canvas deliverables, Living Graph 2.0, 19 built-in widgets, 32 MCP tools, and 0 FPS idle efficiency.","url":"https://pulse-hub.cloud.run/en/","applicationCategory":"DeveloperApplication","operatingSystem":"macOS, Windows, Linux","softwareVersion":"0.1.27","license":"https://opensource.org/licenses/MIT","downloadUrl":"https://github.com/One-h/pulse-hub/releases/tag/v0.1.27","codeRepository":"https://github.com/One-h/pulse-hub","screenshot":"https://pulse-hub.cloud.run/assets/og-cover.png","image":"https://pulse-hub.cloud.run/assets/icon.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"inLanguage":"en","sameAs":["https://github.com/One-h/pulse-hub","https://github.com/One-h/pulse-hub-site"]}</script>
     <link rel="icon" type="image/png" href="/assets/icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -37,51 +39,31 @@
     <header class="site-nav" id="site-nav">
       <div class="container nav-inner">
         <a href="#top" class="brand" id="nav-brand">
-          <img src="/assets/icon.png" alt="Pulse Hub" class="brand-icon" width="28" height="28" />
+          <img src="/assets/icon.webp" alt="Pulse Hub" class="brand-icon" width="28" height="28" />
           <span class="brand-name">Pulse Hub</span>
         </a>
-
         <nav class="nav-links" aria-label="Primary">
           <a href="#demo" data-i18n="nav.demo">Interactive Demo</a>
           <a href="#features" data-i18n="nav.features">Capabilities</a>
           <a href="#widgets" data-i18n="nav.widgets">Widgets</a>
-          <a href="#mcp" data-i18n="nav.mcp">MCP Tools</a>
+          <a href="/en/changelog/">Changelog</a>
+          <a href="/en/faq/">FAQ</a>
           <a href="#download" data-i18n="nav.download">Download</a>
         </nav>
-
         <div class="nav-actions">
           <button type="button" class="cmd-trigger" id="cmd-trigger" aria-label="Open Command Palette">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-              <circle cx="11" cy="11" r="7" />
-              <path d="m20 20-3.5-3.5" />
-            </svg>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
             <span class="cmd-label" data-i18n="nav.search">Palette</span>
             <kbd>⌘K</kbd>
           </button>
-
           <div class="theme-dots" role="group" aria-label="Theme switcher">
             <button type="button" class="theme-dot is-active" data-theme-set="obsidian" title="Obsidian" aria-label="Obsidian theme"></button>
             <button type="button" class="theme-dot" data-theme-set="paper" title="Paper" aria-label="Paper theme"></button>
             <button type="button" class="theme-dot" data-theme-set="slate" title="Nordic Slate" aria-label="Nordic Slate theme"></button>
             <button type="button" class="theme-dot" data-theme-set="amber" title="Studio Amber" aria-label="Studio Amber theme"></button>
           </div>
-
           <button type="button" class="lang-toggle" id="lang-toggle" aria-label="Toggle language">中文</button>
-
-          <a
-            href="https://github.com/One-h/pulse-hub"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="icon-link"
-            id="nav-github"
-            aria-label="GitHub repository"
-          >
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path
-                d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"
-              />
-            </svg>
-          </a>
+          <a href="https://github.com/One-h/pulse-hub" target="_blank" rel="noopener noreferrer" class="icon-link" id="nav-github" aria-label="GitHub repository"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg></a>
         </div>
       </div>
     </header>
@@ -91,32 +73,22 @@
         <div class="hero-copy">
           <h1 data-i18n="hero.title">A spatial desktop canvas<br />for multi-agent orchestration</h1>
           <p class="hero-subtitle" data-i18n="hero.subtitle">Run Claude Code, Codex, Antigravity, OpenCode, and DSH side by side. Stop switching terminal tabs and scrolling endless chat logs—keep deliverables, causal graphs, and metrics on a whisper-quiet desktop wall.</p>
-
           <div class="hero-cta">
             <a href="#download" class="btn btn-primary" id="hero-download-btn">
               <span data-i18n="hero.ctaDownload">Download v0.1.27</span>
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                <path d="M12 5v14m0 0-6-6m6 6 6-6" />
-              </svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 5v14m0 0-6-6m6 6 6-6" /></svg>
             </a>
             <a href="#demo" class="btn btn-secondary" id="hero-demo-btn" data-i18n="hero.ctaDemo">Try Live Canvas</a>
-            <a href="https://github.com/One-h/pulse-hub" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" id="hero-repo-btn">
-              <span>GitHub</span>
-              <span aria-hidden="true">↗</span>
-            </a>
+            <a href="https://github.com/One-h/pulse-hub" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" id="hero-repo-btn"><span>GitHub</span><span aria-hidden="true">↗</span></a>
           </div>
-
           <div class="brew-bar" role="group" aria-label="Homebrew install command">
             <span class="brew-prefix">$</span>
             <code id="brew-command">brew install --cask One-h/tap/pulse-hub</code>
             <button type="button" class="copy-btn" data-copy="brew install --cask One-h/tap/pulse-hub" id="copy-brew-btn" data-i18n="common.copy">Copy</button>
           </div>
-
           <div class="hero-meta">
-            <span>MIT License</span>
-            <span class="meta-sep">·</span>
-            <span>macOS (Apple Silicon / Intel) &amp; Windows</span>
-            <span class="meta-sep">·</span>
+            <span>MIT License</span><span class="meta-sep">·</span>
+            <span>macOS (Apple Silicon / Intel) &amp; Windows</span><span class="meta-sep">·</span>
             <span data-i18n="hero.metaStats">19 built-in widgets · 32 MCP tools · 0 FPS idle</span>
           </div>
         </div>
@@ -126,51 +98,40 @@
         <div class="demo-shell">
           <div class="demo-topbar">
             <div class="demo-hub-pill">
-              <img src="/assets/icon.png" alt="" width="18" height="18" class="demo-mini-icon" />
+              <img src="/assets/icon.webp" alt="" width="18" height="18" class="demo-mini-icon" />
               <span class="demo-hub-title">Pulse Hub</span>
               <span class="demo-canvas-chip" id="demo-active-canvas-label">Main Canvas</span>
             </div>
-
             <div class="demo-controls">
               <button type="button" class="demo-action-btn is-accent" id="demo-push-btn">
-                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <path d="M13 2 3 14h7l-1 8 10-12h-7l1-8Z" />
-                </svg>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8Z" /></svg>
                 <span data-i18n="demo.push">Simulate Push</span>
               </button>
-
               <button type="button" class="demo-action-btn" id="demo-dev-toggle" aria-pressed="false">
                 <span class="dev-dot"></span>
                 <span data-i18n="demo.devMode">Developer Mode</span>
               </button>
             </div>
           </div>
-
           <div class="demo-viewport" id="demo-viewport" aria-label="Interactive Pulse Hub Canvas Demo">
             <div class="demo-stage" id="demo-stage">
               <svg class="demo-edges" id="demo-edges" aria-hidden="true"></svg>
               <div class="demo-cards" id="demo-cards"></div>
             </div>
-            <div class="demo-hint" id="demo-hint" data-i18n="demo.hint">Drag card headers (20px grid snap) · Drag empty space to pan · Try layouts or ⌘K</span>
-                <span data-i18n="demo.canvasMain">Main Canvas</span>
-              </button>
-              <button type="button" class="dock-btn" data-canvas="pr" role="tab" aria-selected="false" id="canvas-tab-pr">
-                <span class="dock-num">2</span>
-                <span data-i18n="demo.canvasPr">PR Review</span>
-              </button>
-              <button type="button" class="dock-btn" data-canvas="radar" role="tab" aria-selected="false" id="canvas-tab-radar">
-                <span class="dock-num">3</span>
-                <span data-i18n="demo.canvasRadar">Focus Radar</span>
-              </button>
+            <div class="demo-hint" id="demo-hint" data-i18n="demo.hint">Drag card headers (20px grid snap) · Drag empty space to pan · Try layouts or ⌘K</div>
+          </div>
+          <div class="demo-dock">
+            <div class="dock-group dock-canvases" role="tablist" aria-label="Canvases">
+              <button type="button" class="dock-btn is-active" data-canvas="main" role="tab" aria-selected="true" id="canvas-tab-main"><span class="dock-num">1</span><span data-i18n="demo.canvasMain">Main Canvas</span></button>
+              <button type="button" class="dock-btn" data-canvas="pr" role="tab" aria-selected="false" id="canvas-tab-pr"><span class="dock-num">2</span><span data-i18n="demo.canvasPr">PR Review</span></button>
+              <button type="button" class="dock-btn" data-canvas="radar" role="tab" aria-selected="false" id="canvas-tab-radar"><span class="dock-num">3</span><span data-i18n="demo.canvasRadar">Focus Radar</span></button>
             </div>
-
             <div class="dock-group dock-layouts" aria-label="Auto layouts">
               <button type="button" class="dock-pill" data-layout="grid" data-i18n="demo.layoutGrid">Grid</button>
               <button type="button" class="dock-pill" data-layout="masonry" data-i18n="demo.layoutMasonry">Masonry</button>
               <button type="button" class="dock-pill" data-layout="focus" data-i18n="demo.layoutFocus">Focus</button>
               <button type="button" class="dock-pill" data-layout="cluster" data-i18n="demo.layoutCluster">Cluster</button>
             </div>
-
             <div class="dock-group dock-zoom" aria-label="Zoom controls">
               <button type="button" class="zoom-btn" id="zoom-out" aria-label="Zoom out">−</button>
               <span class="zoom-readout" id="zoom-readout">100%</span>
@@ -186,43 +147,11 @@
           <h2 data-i18n="features.title">Built for parallel AI workflows</h2>
           <p data-i18n="features.subtitle">Combines a calm floating desktop wall with a visual workspace for local coding agents.</p>
         </div>
-
         <div class="feature-grid">
-          <article class="feature-item">
-            <div class="feature-num">01</div>
-            <h3 data-i18n="features.f1Title">Multi-Agent ACP Orchestration</h3>
-            <p data-i18n="features.f1Desc">Launch Claude Code, Codex, Antigravity, OpenCode, and DSH as concurrent canvas cards (plus custom ACP). Press ⌘N with remembered cwd and engine-isolated models; tool traces collapse by default.</p>
-            <div class="feature-tags">
-              <span>claude</span><span>codex</span><span>agy</span><span>opencode</span><span>dsh</span>
-            </div>
-          </article>
-
-          <article class="feature-item">
-            <div class="feature-num">02</div>
-            <h3 data-i18n="features.f2Title">Canvas Deliverables &amp; Living Graph</h3>
-            <p data-i18n="features.f2Desc">Agents call canvas_deliver to publish versioned Rich cards (18 UI blocks), PR reviews, interactive HTML, and replayable Living Graph 2.0 causal maps directly beside the session.</p>
-            <div class="feature-tags">
-              <span>rich</span><span>graph 2.0</span><span>pr</span><span>html</span><span>markdown</span>
-            </div>
-          </article>
-
-          <article class="feature-item">
-            <div class="feature-num">03</div>
-            <h3 data-i18n="features.f3Title">Event Bus, Rules &amp; Schedules</h3>
-            <p data-i18n="features.f3Desc">Ingest webhooks, native metrics, HTTP polls, and allowlisted CLIs. Route events through deterministic rules (forSec, cooldown, dedup) and wall-clock schedules straight to alerts or ACP sessions.</p>
-            <div class="feature-tags">
-              <span>Push</span><span>Cron</span><span>HITL ui_ask</span><span>Quick Capture ⌥⇧P</span>
-            </div>
-          </article>
-
-          <article class="feature-item">
-            <div class="feature-num">04</div>
-            <h3 data-i18n="features.f4Title">Sandboxed &amp; 0 FPS Idle</h3>
-            <p data-i18n="features.f4Desc">Deny-by-default .pulsewidget packages and an AES-256-GCM local vault keep secrets away from card scripts. Idle cards drop to 0 FPS (&lt; 0.5% CPU) and hidden windows freeze automatically.</p>
-            <div class="feature-tags">
-              <span>0 FPS Idle</span><span>AES-256-GCM</span><span>.pulsewidget</span><span>Deny-by-default</span>
-            </div>
-          </article>
+          <article class="feature-item"><div class="feature-num">01</div><h3 data-i18n="features.f1Title">Multi-Agent ACP Orchestration</h3><p data-i18n="features.f1Desc">Launch Claude Code, Codex, Antigravity, OpenCode, and DSH as concurrent canvas cards (plus custom ACP). Press ⌘N with remembered cwd and engine-isolated models; tool traces collapse by default.</p><div class="feature-tags"><span>claude</span><span>codex</span><span>agy</span><span>opencode</span><span>dsh</span></div></article>
+          <article class="feature-item"><div class="feature-num">02</div><h3 data-i18n="features.f2Title">Canvas Deliverables & Living Graph</h3><p data-i18n="features.f2Desc">Agents call canvas_deliver to publish versioned Rich cards (18 UI blocks), PR reviews, interactive HTML, and replayable Living Graph 2.0 causal maps directly beside the session.</p><div class="feature-tags"><span>rich</span><span>graph 2.0</span><span>pr</span><span>html</span><span>markdown</span></div></article>
+          <article class="feature-item"><div class="feature-num">03</div><h3 data-i18n="features.f3Title">Event Bus, Rules & Schedules</h3><p data-i18n="features.f3Desc">Ingest webhooks, native metrics, HTTP polls, and allowlisted CLIs. Route events through deterministic rules (forSec, cooldown, dedup) and wall-clock schedules straight to alerts or ACP sessions.</p><div class="feature-tags"><span>Push</span><span>Cron</span><span>HITL ui_ask</span><span>Quick Capture ⌥⇧P</span></div></article>
+          <article class="feature-item"><div class="feature-num">04</div><h3 data-i18n="features.f4Title">Sandboxed & 0 FPS Idle</h3><p data-i18n="features.f4Desc">Deny-by-default .pulsewidget packages and an AES-256-GCM local vault keep secrets away from card scripts. Idle cards drop to 0 FPS (< 0.5% CPU) and hidden windows freeze automatically.</p><div class="feature-tags"><span>0 FPS Idle</span><span>AES-256-GCM</span><span>.pulsewidget</span><span>Deny-by-default</span></div></article>
         </div>
       </section>
 
@@ -235,17 +164,11 @@
               <h3 id="gif-title">Switch across four spatial layouts in one click</h3>
               <p id="gif-desc">Switch between Grid, Masonry, Focus, and Task Clusters while preserving pinned and archived cards. Jump across canvases with ⌘1–9.</p>
             </div>
-            <a
-              href="https://github.com/user-attachments/assets/59de4bee-9124-4075-b378-79fc6d3e8122"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="inline-link"
-              data-i18n="showcase.videoLink"
-            >Watch the 30s product demo video ↗</a>
+            <a href="https://github.com/user-attachments/assets/59de4bee-9124-4075-b378-79fc6d3e8122" target="_blank" rel="noopener noreferrer" class="inline-link" data-i18n="showcase.videoLink">Watch the 30s product demo video ↗</a>
           </div>
           <div class="showcase-right">
             <div class="media-frame">
-              <img src="/assets/demo-layout-canvas.gif" alt="Pulse Hub live demo" id="gif-preview" />
+              <img src="/assets/demo-layout-canvas.gif" alt="Pulse Hub live demo" id="gif-preview" width="880" height="495" loading="lazy" />
             </div>
           </div>
         </div>
@@ -260,7 +183,7 @@
           <div class="theme-switcher" id="theme-switcher" role="tablist"></div>
         </div>
         <div class="media-frame theme-preview-frame">
-          <img src="/assets/theme-obsidian.png" alt="Pulse Hub theme preview" id="theme-preview-img" />
+          <img src="/assets/theme-obsidian.webp" alt="Pulse Hub Obsidian theme preview" id="theme-preview-img" width="840" height="432" loading="lazy" />
         </div>
       </section>
 
@@ -445,173 +368,6 @@
           <div class="widget-tech">com.pulsehub.focus-clock · canvas-worker · Push: focus.timer</div>
         </article>
         </div>
-          <p>查看本地 AI 编程工具正在运行与等待确认的任务。</p>
-          <div class="widget-perm">纯本地运行，无需联网</div>
-          <div class="widget-tech">com.pulsehub.agent-radar · schema · agent_monitor · Push</div>
-        </article>
-        <article class="widget-card">
-          <div class="widget-card-top">
-            <h3>Agent 效能复盘</h3>
-            
-          </div>
-          <p>复盘 AI 会话轮次、产物交付与自动路由健康度。</p>
-          <div class="widget-perm">纯本地统计，零权限</div>
-          <div class="widget-tech">com.pulsehub.agent-ops · schema · hub_analytics</div>
-        </article>
-        <article class="widget-card">
-          <div class="widget-card-top">
-            <h3>Git 仓库状态</h3>
-            
-          </div>
-          <p>快速查看本地项目当前分支与未提交改动。</p>
-          <div class="widget-perm">只读本地 Git 状态</div>
-          <div class="widget-tech">com.pulsehub.git-status · schema · local_command: git</div>
-        </article>
-        <article class="widget-card">
-          <div class="widget-card-top">
-            <h3>本机端口监听</h3>
-            
-          </div>
-          <p>一眼看清正在监听的开发端口、进程与 PID。</p>
-          <div class="widget-perm">只读本地端口进程</div>
-          <div class="widget-tech">com.pulsehub.dev-ports · schema · local_command: lsof</div>
-        </article>
-        <article class="widget-card">
-          <div class="widget-card-top">
-            <h3>GitHub 研发巡检</h3>
-            
-          </div>
-          <p>一屏盯住仓库 PR、CI 与 Issue 依赖阻塞。</p>
-          <div class="widget-perm">仅联网访问 GitHub</div>
-          <div class="widget-tech">com.pulsehub.github-dev-watcher · schema · http_poll: api.github.com</div>
-        </article>
-        <article class="widget-card">
-          <div class="widget-card-top">
-            <h3>Actions 构建</h3>
-            
-          </div>
-          <p>盯住仓库最近构建状态、分支与耗时，失败自动提醒。</p>
-          <div class="widget-perm">通过 gh CLI 只读查询</div>
-          <div class="widget-tech">com.pulsehub.gh-actions · schema · local_command: gh</div>
-        </article>
-        <article class="widget-card">
-          <div class="widget-card-top">
-            <h3>Docker 容器</h3>
-            
-          </div>
-          <p>一览本地容器运行状态、镜像与端口映射，异常自动提醒。</p>
-          <div class="widget-perm">只读本地 Docker 状态</div>
-          <div class="widget-tech">com.pulsehub.docker-monitor · schema · local_command: docker</div>
-        </article>
-        <article class="widget-card">
-          <div class="widget-card-top">
-            <h3>Worktree 总览</h3>
-            
-          </div>
-          <p>一览仓库下全部 worktree 路径与分支，识别待清理目录。</p>
-          <div class="widget-perm">只读本地 Git 目录</div>
-          <div class="widget-tech">com.pulsehub.git-worktrees · schema · local_command: git</div>
-        </article>
-        <article class="widget-card">
-          <div class="widget-card-top">
-            <h3>接口存活监控</h3>
-            
-          </div>
-          <p>盯住服务状态码、耗时趋势与连续失败次数，异常即提醒。</p>
-          <div class="widget-perm">仅访问指定监控地址</div>
-          <div class="widget-tech">com.pulsehub.endpoint-uptime · schema · http_poll</div>
-        </article>
-        <article class="widget-card">
-          <div class="widget-card-top">
-            <h3>磁盘与电池</h3>
-            
-          </div>
-          <p>矢量仪表环呈现磁盘剩余空间与电池电量，空间不足提前预警。</p>
-          <div class="widget-perm">读取本地磁盘与电量</div>
-          <div class="widget-tech">com.pulsehub.disk-power · svg · local_command: df, pmset</div>
-        </article>
-        <article class="widget-card">
-          <div class="widget-card-top">
-            <h3>CPU 脉冲雷达</h3>
-            <span class="starter-tag">默认预装</span>
-          </div>
-          <p>实时查看 CPU 占用趋势与高负载波动。</p>
-          <div class="widget-perm">原生本机指标，零联网</div>
-          <div class="widget-tech">com.pulsehub.pulse-radar · canvas-worker · system_metrics · Push</div>
-        </article>
-        <article class="widget-card">
-          <div class="widget-card-top">
-            <h3>系统与延迟指标</h3>
-            <span class="starter-tag">默认预装</span>
-          </div>
-          <p>一眼掌握核心负载、内存占用与响应延迟。</p>
-          <div class="widget-perm">原生本机指标 + 本地探活</div>
-          <div class="widget-tech">com.pulsehub.service-metrics · schema · system_metrics · Push</div>
-        </article>
-        <article class="widget-card">
-          <div class="widget-card-top">
-            <h3>构建与告警动态</h3>
-            
-          </div>
-          <p>汇总构建进度与重要系统告警的时间线。</p>
-          <div class="widget-perm">接收本地推送与提醒</div>
-          <div class="widget-tech">com.pulsehub.webhook-alerts · schema · http_poll · Push</div>
-        </article>
-        <article class="widget-card">
-          <div class="widget-card-top">
-            <h3>快捷指令台</h3>
-            
-          </div>
-          <p>可自定义按钮矩阵，一键运行常用 AI 指令与本地操作。</p>
-          <div class="widget-perm">本地隔离交互面板</div>
-          <div class="widget-tech">com.pulsehub.action-deck · html-sandbox · html-sandbox · bus_publish</div>
-        </article>
-        <article class="widget-card">
-          <div class="widget-card-top">
-            <h3>多时区与倒计时</h3>
-            
-          </div>
-          <p>本地时间、UTC 换算与协作时区对照，加发版倒计时。</p>
-          <div class="widget-perm">纯本地时钟计算</div>
-          <div class="widget-tech">com.pulsehub.world-clock · schema · system_metrics (30s tick)</div>
-        </article>
-        <article class="widget-card">
-          <div class="widget-card-top">
-            <h3>技术资讯速览</h3>
-            
-          </div>
-          <p>定时抓取 Hacker News 热门技术动态，配 AI 三条速读。</p>
-          <div class="widget-perm">仅访问 hn.algolia.com</div>
-          <div class="widget-tech">com.pulsehub.tech-feed · schema · http_poll: hn.algolia.com</div>
-        </article>
-        <article class="widget-card">
-          <div class="widget-card-top">
-            <h3>速记便签本</h3>
-            
-          </div>
-          <p>随手记录灵感与待办，支持分段查看与复制。</p>
-          <div class="widget-perm">纯本地运行，无需联网</div>
-          <div class="widget-tech">com.pulsehub.quick-scratchpad · html-sandbox · bus: notes.updated</div>
-        </article>
-        <article class="widget-card">
-          <div class="widget-card-top">
-            <h3>三列任务看板</h3>
-            
-          </div>
-          <p>用待办、进行中、已完成三列直观管理日常任务。</p>
-          <div class="widget-perm">纯本地运行，无需联网</div>
-          <div class="widget-tech">com.pulsehub.mini-kanban · html-sandbox · bus: kanban.updated</div>
-        </article>
-        <article class="widget-card">
-          <div class="widget-card-top">
-            <h3>专注番茄钟</h3>
-            
-          </div>
-          <p>高对比专注计时表盘，切换专注与休息一目了然。</p>
-          <div class="widget-perm">纯本地运行，无需联网</div>
-          <div class="widget-tech">com.pulsehub.focus-clock · canvas-worker · Push: focus.timer</div>
-        </article>
-        </div>
       </section>
 
       <section class="section container" id="mcp">
@@ -625,7 +381,6 @@
             <button type="button" class="copy-btn" data-copy="http://127.0.0.1:4820/mcp" data-i18n="common.copy">Copy</button>
           </div>
         </div>
-
         <div class="mcp-grid" id="mcp-grid">
         <article class="mcp-card">
           <div class="mcp-card-head">
@@ -708,90 +463,13 @@
           </div>
         </article>
         </div>
-          <p>读取画布上下文与语言；交付并增量更新 5 类产物及 Living Graph 因果图谱。</p>
-          <div class="tool-chips">
-            <code>canvas_context</code><code>canvas_deliver</code><code>canvas_rich_patch</code><code>canvas_graph_patch</code><code>canvas_graph_read</code>
-          </div>
-        </article>
-        <article class="mcp-card">
-          <div class="mcp-card-head">
-            <h3>多 Agent ACP 编排</h3>
-            <span class="mcp-count">7 个</span>
-          </div>
-          <p>跨画布发现会话、读取时间线、带谱系派生子会话、排队发指令与归档清理。</p>
-          <div class="tool-chips">
-            <code>acp_list</code><code>acp_read</code><code>acp_spawn</code><code>acp_send</code><code>acp_cancel</code><code>acp_archive</code><code>acp_delete</code>
-          </div>
-        </article>
-        <article class="mcp-card">
-          <div class="mcp-card-head">
-            <h3>自动化与通知规则</h3>
-            <span class="mcp-count">3 个</span>
-          </div>
-          <p>热更新确定性事件路由规则，支持持续时长、冷却与去重并自动派单给 ACP 会话。</p>
-          <div class="tool-chips">
-            <code>rule_list</code><code>rule_upsert</code><code>rule_delete</code>
-          </div>
-        </article>
-        <article class="mcp-card">
-          <div class="mcp-card-head">
-            <h3>壁钟定时触发器</h3>
-            <span class="mcp-count">3 个</span>
-          </div>
-          <p>管理每日、工作日、5 字段 Cron 或唤醒一次的本地定时触发器。</p>
-          <div class="tool-chips">
-            <code>schedule_list</code><code>schedule_upsert</code><code>schedule_delete</code>
-          </div>
-        </article>
-        <article class="mcp-card">
-          <div class="mcp-card-head">
-            <h3>人机协同收件箱 (HITL)</h3>
-            <span class="mcp-count">2 个</span>
-          </div>
-          <p>发起阻塞式 confirm / choice / form 审批卡，或幂等更新状态进度卡。</p>
-          <div class="tool-chips">
-            <code>ui_ask</code><code>ui_present</code>
-          </div>
-        </article>
-        <article class="mcp-card">
-          <div class="mcp-card-head">
-            <h3>卡片包管理</h3>
-            <span class="mcp-count">6 个</span>
-          </div>
-          <p>读取卡片包、在真实沙箱中试跑校验、写入更新、导出 .pulsewidget 与确认删除。</p>
-          <div class="tool-chips">
-            <code>widget_list</code><code>widget_read</code><code>widget_verify</code><code>widget_write</code><code>widget_export</code><code>widget_delete</code>
-          </div>
-        </article>
-        <article class="mcp-card">
-          <div class="mcp-card-head">
-            <h3>画布与布局管理</h3>
-            <span class="mcp-count">4 个</span>
-          </div>
-          <p>管理多画布、坐标尺寸与视口固定态，触发 Grid / Masonry / Focus / Cluster 布局。</p>
-          <div class="tool-chips">
-            <code>canvas_list</code><code>canvas_create</code><code>canvas_layout</code><code>canvas_auto_layout</code>
-          </div>
-        </article>
-        <article class="mcp-card">
-          <div class="mcp-card-head">
-            <h3>事件总线检查</h3>
-            <span class="mcp-count">2 个</span>
-          </div>
-          <p>列出活跃事件主题并检视脱敏后的近期事件样本。</p>
-          <div class="tool-chips">
-            <code>topic_list</code><code>topic_inspect</code>
-          </div>
-        </article>
-        </div>
       </section>
 
       <section class="section container" id="download">
         <div class="section-head">
-          <h2 data-i18n="download.title">Install &amp; Quick Start</h2>
+          <h2 data-i18n="download.title">Install & Quick Start</h2>
           <p data-i18n="download.subtitle">Latest release v0.1.27 with prebuilt macOS and Windows installers, or build from source.</p>
         </div>
-
         <div class="download-grid" id="download-grid">
         <article class="dl-card is-primary">
           <div>
@@ -846,71 +524,19 @@
           </div>
         </article>
         </div>
-            <div class="dl-arch">Apple Silicon (M1–M4)</div>
-            <div class="dl-note">推荐用于 Apple 芯片 Mac</div>
-          </div>
-          <div class="dl-actions">
-            <a href="https://github.com/One-h/pulse-hub/releases/download/v0.1.27/Pulse-Hub_0.1.27_aarch64.dmg" target="_blank" rel="noopener noreferrer" class="dl-btn" id="dl-mac-arm">
-              下载
-            </a>
-            
-          </div>
-        </article>
-        <article class="dl-card ">
-          <div>
-            <div class="dl-os">macOS</div>
-            <div class="dl-arch">Intel (x86_64)</div>
-            <div class="dl-note">适用于 Intel 芯片 Mac</div>
-          </div>
-          <div class="dl-actions">
-            <a href="https://github.com/One-h/pulse-hub/releases/download/v0.1.27/Pulse-Hub_0.1.27_x64.dmg" target="_blank" rel="noopener noreferrer" class="dl-btn" id="dl-mac-x64">
-              下载
-            </a>
-            
-          </div>
-        </article>
-        <article class="dl-card ">
-          <div>
-            <div class="dl-os">Windows</div>
-            <div class="dl-arch">x64 NSIS (.exe)</div>
-            <div class="dl-note">同时提供 MSI 企业安装包</div>
-          </div>
-          <div class="dl-actions">
-            <a href="https://github.com/One-h/pulse-hub/releases/download/v0.1.27/Pulse-Hub_0.1.27_x64-setup.exe" target="_blank" rel="noopener noreferrer" class="dl-btn" id="dl-win-exe">
-              下载
-            </a>
-            <a href="https://github.com/One-h/pulse-hub/releases/download/v0.1.27/Pulse-Hub_0.1.27_x64_en-US.msi" target="_blank" rel="noopener noreferrer" class="dl-alt">MSI ↗</a>
-          </div>
-        </article>
-        <article class="dl-card ">
-          <div>
-            <div class="dl-os">Linux</div>
-            <div class="dl-arch">From Source</div>
-            <div class="dl-note">v0.1.27 暂未提供预编译包</div>
-          </div>
-          <div class="dl-actions">
-            <a href="#build-source"  class="dl-btn" id="dl-linux">
-              查看源码命令 ↓
-            </a>
-            
-          </div>
-        </article>
-        </div>
-
         <div class="install-note">
           <strong data-i18n="download.unsignedTitle">First-launch note for unsigned builds</strong>
-          <p data-i18n="download.unsignedBody">Pulse Hub is not notarized by Apple yet. Proceed only if you trust the publisher and verify SHA256SUMS.txt. On macOS, click Open Anyway in System Settings → Privacy &amp; Security; on Windows, click More info → Run anyway.</p>
+          <p data-i18n="download.unsignedBody">Pulse Hub is not notarized by Apple yet. Proceed only if you trust the publisher and verify SHA256SUMS.txt. On macOS, click Open Anyway in System Settings → Privacy & Security; on Windows, click More info → Run anyway.</p>
           <div class="install-links">
             <a href="https://github.com/One-h/pulse-hub/releases/download/v0.1.27/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">SHA256SUMS.txt ↗</a>
             <a href="https://github.com/One-h/pulse-hub/releases" target="_blank" rel="noopener noreferrer" data-i18n="download.allReleases">All Releases ↗</a>
             <a href="https://github.com/One-h/homebrew-tap" target="_blank" rel="noopener noreferrer">Homebrew Tap ↗</a>
           </div>
         </div>
-
         <div class="dual-panel" id="build-source">
           <div class="code-panel">
             <div class="code-panel-head">
-              <span data-i18n="download.sourceTitle">Build &amp; run from source</span>
+              <span data-i18n="download.sourceTitle">Build & run from source</span>
               <button type="button" class="copy-btn" data-copy="git clone https://github.com/One-h/pulse-hub.git && cd pulse-hub && pnpm install && pnpm dev" data-i18n="common.copy">Copy</button>
             </div>
             <pre><code>git clone https://github.com/One-h/pulse-hub.git
@@ -926,11 +552,8 @@ cargo run --manifest-path src-tauri/Cargo.toml
 # Or build production installers
 pnpm tauri build</code></pre>
           </div>
-
           <div class="shortcuts-panel">
-            <div class="code-panel-head">
-              <span data-i18n="shortcuts.title">Keyboard Shortcuts</span>
-            </div>
+            <div class="code-panel-head"><span data-i18n="shortcuts.title">Keyboard Shortcuts</span></div>
             <ul class="shortcuts-list" id="shortcuts-list">
             <li>
               <span>Toggle Global Command Palette</span>
@@ -967,29 +590,42 @@ pnpm tauri build</code></pre>
             </ul>
           </div>
         </div>
+
+        <div class="resources-strip">
+          <a href="/en/guides/parallel-pr-review/" class="resource-card">
+            <h3>Parallel PR Review Guide →</h3>
+            <p>Run Claude Code and Codex side by side via ⌘N to catch regressions and missing tests with Living Graph 2.0.</p>
+          </a>
+          <a href="/en/changelog/" class="resource-card">
+            <h3>Changelog →</h3>
+            <p>Browse v0.1.27 and recent real GitHub release notes with direct downloads.</p>
+          </a>
+          <a href="/en/faq/" class="resource-card">
+            <h3>FAQ →</h3>
+            <p>Answers on installation, Apple notarization, MCP setup, AES-256-GCM vault, and 0 FPS idle budgets.</p>
+          </a>
+        </div>
       </section>
     </main>
 
     <footer class="site-footer container">
       <div class="footer-left">
-        <img src="/assets/icon.png" alt="Pulse Hub" width="22" height="22" class="footer-icon" />
+        <img src="/assets/icon.webp" alt="Pulse Hub" width="22" height="22" class="footer-icon" loading="lazy" />
         <span><strong>Pulse Hub</strong> · v0.1.27 · MIT License</span>
       </div>
       <div class="footer-links">
+        <a href="/en/guides/parallel-pr-review/">PR Review Guide</a>
+        <a href="/en/changelog/">Changelog</a>
+        <a href="/en/faq/">FAQ</a>
         <a href="https://github.com/One-h/pulse-hub" target="_blank" rel="noopener noreferrer">GitHub</a>
         <a href="https://github.com/One-h/pulse-hub/blob/main/docs/architecture.md" target="_blank" rel="noopener noreferrer" data-i18n="footer.arch">Architecture</a>
-        <a href="https://github.com/One-h/pulse-hub/blob/main/docs/protocol-spec.md" target="_blank" rel="noopener noreferrer" data-i18n="footer.protocol">Protocol Spec</a>
-        <a href="https://github.com/One-h/pulse-hub/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer" data-i18n="footer.contrib">Contributing</a>
       </div>
     </footer>
 
     <div class="palette-backdrop" id="palette-backdrop" hidden>
       <div class="palette-modal" role="dialog" aria-modal="true" aria-label="Command Palette">
         <div class="palette-input-wrap">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-            <circle cx="11" cy="11" r="7" />
-            <path d="m20 20-3.5-3.5" />
-          </svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
           <input type="text" id="palette-input" autocomplete="off" placeholder="Search canvases, layouts, themes, or actions…" />
           <kbd>Esc</kbd>
         </div>
@@ -998,7 +634,6 @@ pnpm tauri build</code></pre>
     </div>
 
     <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
-
     <script type="module" src="/app.js"></script>
   </body>
 </html>

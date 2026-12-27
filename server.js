@@ -87,8 +87,17 @@ const server = http.createServer((req, res) => {
     return;
   }
 
-  if (decodedPath === '/en') {
-    res.writeHead(301, { Location: '/en/' });
+  const CANONICAL_DIRS = new Set([
+    '/en',
+    '/changelog',
+    '/en/changelog',
+    '/faq',
+    '/en/faq',
+    '/guides/parallel-pr-review',
+    '/en/guides/parallel-pr-review',
+  ]);
+  if (CANONICAL_DIRS.has(decodedPath)) {
+    res.writeHead(301, { Location: `${decodedPath}/` });
     res.end();
     return;
   }

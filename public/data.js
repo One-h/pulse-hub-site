@@ -61,7 +61,7 @@ export const THEMES = {
     mode: 'dark',
     labelZh: '深邃石墨 · 靛蓝',
     labelEn: 'Deep graphite · Indigo',
-    img: '/assets/theme-obsidian.png',
+    img: '/assets/theme-obsidian.webp',
   },
   paper: {
     id: 'paper',
@@ -71,7 +71,7 @@ export const THEMES = {
     mode: 'light',
     labelZh: '纸感浅色 · 钴蓝',
     labelEn: 'Daylight editorial · Cobalt',
-    img: '/assets/theme-paper.png',
+    img: '/assets/theme-paper.webp',
   },
   slate: {
     id: 'slate',
@@ -81,7 +81,7 @@ export const THEMES = {
     mode: 'dark',
     labelZh: '冷灰岩蓝 · 青绿',
     labelEn: 'Cool slate · Muted teal',
-    img: '/assets/theme-slate.png',
+    img: '/assets/theme-slate.webp',
   },
   amber: {
     id: 'amber',
@@ -91,7 +91,7 @@ export const THEMES = {
     mode: 'dark',
     labelZh: '暖调炭黑 · 琥珀',
     labelEn: 'Warm charcoal · Amber',
-    img: '/assets/theme-amber.png',
+    img: '/assets/theme-amber.webp',
   },
 };
 

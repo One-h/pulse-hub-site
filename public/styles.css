@@ -1828,3 +1828,357 @@ kbd {
     gap: 4px;
   }
 }
+
+/* ---------- Sub-pages: Changelog, FAQ, Guides ---------- */
+
+.subpage-hero {
+  padding: 52px 24px 32px;
+  max-width: 900px;
+}
+
+.breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 12.5px;
+  color: var(--ph-text-muted);
+  margin-bottom: 18px;
+}
+
+.breadcrumbs a {
+  color: var(--ph-text-secondary);
+}
+
+.breadcrumbs a:hover {
+  color: var(--ph-accent);
+}
+
+.subpage-hero h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.12;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.subpage-lead {
+  margin: 16px 0 0;
+  font-size: 16px;
+  line-height: 1.68;
+  color: var(--ph-text-secondary);
+  max-width: 720px;
+}
+
+.subpage-body {
+  padding: 8px 24px 36px;
+  max-width: 900px;
+}
+
+.subpage-body-wide {
+  max-width: var(--container-w);
+}
+
+/* Changelog timeline */
+.release-list {
+  display: grid;
+  gap: 18px;
+}
+
+.release-card {
+  padding: 24px 26px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--ph-border);
+  background: var(--ph-surface);
+}
+
+.release-card.is-latest {
+  border-color: color-mix(in srgb, var(--ph-accent) 55%, var(--ph-border));
+}
+
+.release-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--ph-border);
+}
+
+.release-title-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.release-head h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.release-date {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  color: var(--ph-text-muted);
+}
+
+.release-body {
+  margin-top: 14px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--ph-text-secondary);
+}
+
+.release-body h3 {
+  margin: 14px 0 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ph-text-primary);
+}
+
+.release-body ul {
+  margin: 6px 0 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 5px;
+}
+
+.release-body a {
+  color: var(--ph-accent);
+}
+
+.release-body code {
+  font-size: 12.5px;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: var(--ph-canvas-bg);
+  border: 1px solid var(--ph-border);
+  color: var(--ph-text-primary);
+}
+
+/* FAQ Accordion */
+.faq-list {
+  display: grid;
+  gap: 12px;
+}
+
+.faq-item {
+  border-radius: 12px;
+  border: 1px solid var(--ph-border);
+  background: var(--ph-surface);
+  overflow: hidden;
+  transition: border-color 0.15s ease;
+}
+
+.faq-item[open] {
+  border-color: var(--ph-border-strong);
+}
+
+.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 18px 20px;
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--ph-text-primary);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: '+';
+  font-family: var(--font-mono);
+  font-size: 18px;
+  color: var(--ph-accent);
+  flex-shrink: 0;
+}
+
+.faq-item[open] summary::after {
+  content: '−';
+}
+
+.faq-answer {
+  padding: 0 20px 20px;
+  font-size: 14.5px;
+  line-height: 1.72;
+  color: var(--ph-text-secondary);
+}
+
+.faq-answer p {
+  margin: 0;
+}
+
+.faq-answer code {
+  font-size: 12.5px;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: var(--ph-canvas-bg);
+  border: 1px solid var(--ph-border);
+  color: var(--ph-text-primary);
+}
+
+/* Guide article */
+.guide-section {
+  margin-top: 34px;
+}
+
+.guide-section h2 {
+  margin: 0 0 12px;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.guide-section p {
+  margin: 0 0 14px;
+  font-size: 15px;
+  line-height: 1.75;
+  color: var(--ph-text-secondary);
+}
+
+.guide-steps {
+  display: grid;
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.guide-step {
+  padding: 20px 22px;
+  border-radius: 12px;
+  border: 1px solid var(--ph-border);
+  background: var(--ph-surface);
+}
+
+.guide-step-num {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--ph-accent);
+  margin-bottom: 6px;
+}
+
+.guide-step h3 {
+  margin: 0 0 8px;
+  font-size: 17px;
+}
+
+.guide-step p {
+  margin: 0;
+  font-size: 14.5px;
+}
+
+.prompt-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 14px;
+}
+
+.compare-table-wrap {
+  overflow-x: auto;
+  border-radius: 12px;
+  border: 1px solid var(--ph-border);
+  background: var(--ph-surface);
+  margin-top: 14px;
+}
+
+.compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+
+.compare-table th,
+.compare-table td {
+  text-align: left;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--ph-border);
+}
+
+.compare-table tr:last-child td {
+  border-bottom: none;
+}
+
+.compare-table th {
+  background: var(--ph-surface-elevated);
+  font-weight: 600;
+  color: var(--ph-text-primary);
+}
+
+.compare-table td {
+  color: var(--ph-text-secondary);
+}
+
+.subpage-cta-box {
+  margin-top: 40px;
+  padding: 26px;
+  border-radius: 14px;
+  border: 1px solid color-mix(in srgb, var(--ph-accent) 45%, var(--ph-border));
+  background: var(--ph-accent-soft);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.subpage-cta-box h3 {
+  margin: 0 0 4px;
+  font-size: 18px;
+}
+
+.subpage-cta-box p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--ph-text-secondary);
+}
+
+/* Home footer & resources bar */
+.resources-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.resource-card {
+  padding: 18px 20px;
+  border-radius: 12px;
+  border: 1px solid var(--ph-border);
+  background: var(--ph-surface);
+  transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.resource-card:hover {
+  border-color: var(--ph-accent);
+  transform: translateY(-2px);
+}
+
+.resource-card h3 {
+  margin: 0 0 6px;
+  font-size: 15.5px;
+  font-weight: 600;
+}
+
+.resource-card p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--ph-text-secondary);
+  line-height: 1.55;
+}
+
+@media (max-width: 720px) {
+  .prompt-pair,
+  .resources-strip {
+    grid-template-columns: 1fr;
+  }
+}

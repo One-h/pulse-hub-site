@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="obsidian">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>常见问题 (FAQ) — Pulse Hub</title>
+    <meta name="description" content="关于 Pulse Hub 安装、未签名启动、Claude Code / Codex 接入、MCP 服务、隐私安全与 0 FPS 省电机制的常见问题解答。" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="google-site-verification" content="E3gkyeYdw-XpWZ_iKVEf2N0OHUQUzrYU2JhdIn56zmk" />
+    <link rel="canonical" href="https://pulse-hub.cloud.run/faq/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://pulse-hub.cloud.run/faq/" />
+    <link rel="alternate" hreflang="en" href="https://pulse-hub.cloud.run/en/faq/" />
+    <link rel="alternate" hreflang="x-default" href="https://pulse-hub.cloud.run/faq/" />
+    <meta property="og:site_name" content="Pulse Hub" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://pulse-hub.cloud.run/faq/" />
+    <meta property="og:title" content="常见问题 (FAQ) — Pulse Hub" />
+    <meta property="og:description" content="关于 Pulse Hub 安装、未签名启动、Claude Code / Codex 接入、MCP 服务、隐私安全与 0 FPS 省电机制的常见问题解答。" />
+    <meta property="og:image" content="https://pulse-hub.cloud.run/assets/og-cover.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="常见问题 (FAQ) — Pulse Hub" />
+    <meta name="twitter:description" content="关于 Pulse Hub 安装、未签名启动、Claude Code / Codex 接入、MCP 服务、隐私安全与 0 FPS 省电机制的常见问题解答。" />
+    <meta name="twitter:image" content="https://pulse-hub.cloud.run/assets/og-cover.png" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Pulse Hub 是什么？和终端多开、IDE 内置聊天有什么区别？","acceptedAnswer":{"@type":"Answer","text":"Pulse Hub 是一款开源的空间桌面画布，把本地多个 AI 编程 Agent（Claude Code、Codex、Antigravity、OpenCode、DSH）放在同一张可拖拽画布上并行编排。和终端多开相比，它自动折叠中间工具调用并把复杂输出交付为带版本号的卡片（Rich 卡片、PR 评审卡、Living Graph 2.0）；不用在标签页和长聊天流之间来回翻找。"}},{"@type":"Question","name":"Pulse Hub 支持哪些 AI 引擎与操作系统？","acceptedAnswer":{"@type":"Answer","text":"内置支持 Claude Code（claude）、Codex（codex）、Antigravity（agy）、OpenCode（opencode）与 DSH（dsh），也支持在设置中配置自定义 ACP 启动命令。预编译安装包覆盖 macOS（Apple Silicon / Intel）和 Windows（x64 EXE / MSI）；Linux 可通过 pnpm tauri build 从源码构建运行。"}},{"@type":"Question","name":"macOS 安装后提示“无法验证开发者”怎么办？","acceptedAnswer":{"@type":"Answer","text":"Pulse Hub 当前尚未购买 Apple 开发者公证证书。请仅在确认信任来源（One-h/pulse-hub 与 One-h/homebrew-tap）并核对 SHA256SUMS.txt 后启动：首次被拦截时，打开「系统设置 → 隐私与安全性」点击「仍要打开」即可。Windows 若弹出 SmartScreen，请点击「更多信息 → 仍要运行」。"}},{"@type":"Question","name":"如何用 Homebrew 安装和更新 Pulse Hub？","acceptedAnswer":{"@type":"Answer","text":"在终端执行 brew install --cask One-h/tap/pulse-hub 即可安装。如提示缺少 Tap，先运行 brew tap One-h/tap；如提示信任确认，运行 brew trust --cask One-h/tap/pulse-hub。应用内也内置了基于 Ed25519 签名的确认式自动更新提示。"}},{"@type":"Question","name":"不安装任何 AI CLI 工具能用 Pulse Hub 吗？","acceptedAnswer":{"@type":"Answer","text":"可以。首次启动无需任何 CLI 就会自动安装 CPU 脉冲雷达和系统延迟指标卡片，还可以随时添加内置的 19 张系统监控、Git 状态、Docker、端口监听、番茄钟与看板卡片。"}},{"@type":"Question","name":"Pulse Hub 如何接入 MCP？外部工具也能连接吗？","acceptedAnswer":{"@type":"Answer","text":"Pulse Hub 内置本地 Streamable HTTP MCP Server（默认 http://127.0.0.1:4820/mcp，Bearer Token 鉴权），提供 32 个涵盖画布交付、ACP 编排、规则、定时与 HITL 审批的工具。所有由 Pulse Hub 启动的 ACP 会话会自动挂载该服务，外部 MCP 客户端也可复制设置页中的配置接入。"}},{"@type":"Question","name":"我的 API Token 和代码隐私安全吗？","acceptedAnswer":{"@type":"Answer","text":"所有 API 密钥都经 AES-256-GCM 加密保存在本地 SQLite 中，主密钥独立存放；前端和插件脚本永远拿不到明文，仅在底层代理发请求时解析 {{secret:key_name}}。每张卡片默认零权限运行，网络域名与本地命令行均为显式白名单，且屏蔽 169.254.169.254 与裸 Shell。"}},{"@type":"Question","name":"常驻桌面会不会很耗电或吃 CPU？","acceptedAnswer":{"@type":"Answer","text":"不会。Pulse Hub 设计了严格的 0 FPS 空闲预算：卡片静止后自动停止动画循环（CPU 占用 &lt; 0.5%，GPU 0%）；窗口最小化或被遮挡时自动冻结 Worker；共享多路复用子进程在退出或手动断开后可完全释放至 0 MB。"}},{"@type":"Question","name":"什么是 Living Graph 2.0？","acceptedAnswer":{"@type":"Answer","text":"Living Graph 2.0 是 Pulse Hub 的增量式因果与架构图谱卡片。Agent 可以通过 canvas_graph_patch 以低 Token 成本逐节点更新排查或设计过程，用户可点击任意节点高亮上下游因果路径、按时间线回放演进步骤（1x / 2x），或分叉探索不同方案。"}},{"@type":"Question","name":"Pulse Hub 收费吗？开源协议是什么？","acceptedAnswer":{"@type":"Answer","text":"Pulse Hub 完全免费开源，采用 MIT License。你可以在 GitHub 仓库 One-h/pulse-hub 查看全部源码、提交 Issue 或参与贡献。"}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Pulse Hub","item":"https://pulse-hub.cloud.run/"},{"@type":"ListItem","position":2,"name":"FAQ","item":"https://pulse-hub.cloud.run/faq/"}]}</script>
+    <link rel="icon" type="image/png" href="/assets/icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-nav">
+      <div class="container nav-inner">
+        <a href="/" class="brand">
+          <img src="/assets/icon.webp" alt="Pulse Hub" class="brand-icon" width="28" height="28" />
+          <span class="brand-name">Pulse Hub</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="/#demo">在线体验</a>
+          <a href="/guides/parallel-pr-review/">并行评审指南</a>
+          <a href="/changelog/">更新日志</a>
+          <a href="/faq/">FAQ</a>
+          <a href="/#download">下载</a>
+        </nav>
+        <div class="nav-actions">
+          <div class="theme-dots" role="group" aria-label="Theme switcher">
+            <button type="button" class="theme-dot is-active" data-theme-set="obsidian" title="Obsidian" aria-label="Obsidian theme"></button>
+            <button type="button" class="theme-dot" data-theme-set="paper" title="Paper" aria-label="Paper theme"></button>
+            <button type="button" class="theme-dot" data-theme-set="slate" title="Nordic Slate" aria-label="Nordic Slate theme"></button>
+            <button type="button" class="theme-dot" data-theme-set="amber" title="Studio Amber" aria-label="Studio Amber theme"></button>
+          </div>
+          <a href="/en/faq/" class="lang-toggle">EN</a>
+          <a href="https://github.com/One-h/pulse-hub" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg></a>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="subpage-hero container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="/">Pulse Hub</a><span>/</span><span>FAQ</span>
+        </nav>
+        <h1>常见问题 (FAQ)</h1>
+        <p class="subpage-lead">关于安装、未签名启动、多 Agent 编排、MCP 工具集、安全隔离与性能的常见疑问解答。</p>
+      </section>
+      <section class="subpage-body container">
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Pulse Hub 是什么？和终端多开、IDE 内置聊天有什么区别？</summary>
+            <div class="faq-answer"><p>Pulse Hub 是一款开源的空间桌面画布，把本地多个 AI 编程 Agent（Claude Code、Codex、Antigravity、OpenCode、DSH）放在同一张可拖拽画布上并行编排。和终端多开相比，它自动折叠中间工具调用并把复杂输出交付为带版本号的卡片（Rich 卡片、PR 评审卡、Living Graph 2.0）；不用在标签页和长聊天流之间来回翻找。</p></div>
+          </details>
+          <details class="faq-item" open>
+            <summary>Pulse Hub 支持哪些 AI 引擎与操作系统？</summary>
+            <div class="faq-answer"><p>内置支持 Claude Code（<code>claude</code>）、Codex（<code>codex</code>）、Antigravity（<code>agy</code>）、OpenCode（<code>opencode</code>）与 DSH（<code>dsh</code>），也支持在设置中配置自定义 ACP 启动命令。预编译安装包覆盖 macOS（Apple Silicon / Intel）和 Windows（x64 EXE / MSI）；Linux 可通过 <code>pnpm tauri build</code> 从源码构建运行。</p></div>
+          </details>
+          <details class="faq-item" >
+            <summary>macOS 安装后提示“无法验证开发者”怎么办？</summary>
+            <div class="faq-answer"><p>Pulse Hub 当前尚未购买 Apple 开发者公证证书。请仅在确认信任来源（<code>One-h/pulse-hub</code> 与 <code>One-h/homebrew-tap</code>）并核对 <code>SHA256SUMS.txt</code> 后启动：首次被拦截时，打开「系统设置 → 隐私与安全性」点击「仍要打开」即可。Windows 若弹出 SmartScreen，请点击「更多信息 → 仍要运行」。</p></div>
+          </details>
+          <details class="faq-item" >
+            <summary>如何用 Homebrew 安装和更新 Pulse Hub？</summary>
+            <div class="faq-answer"><p>在终端执行 <code>brew install --cask One-h/tap/pulse-hub</code> 即可安装。如提示缺少 Tap，先运行 <code>brew tap One-h/tap</code>；如提示信任确认，运行 <code>brew trust --cask One-h/tap/pulse-hub</code>。应用内也内置了基于 Ed25519 签名的确认式自动更新提示。</p></div>
+          </details>
+          <details class="faq-item" >
+            <summary>不安装任何 AI CLI 工具能用 Pulse Hub 吗？</summary>
+            <div class="faq-answer"><p>可以。首次启动无需任何 CLI 就会自动安装 CPU 脉冲雷达和系统延迟指标卡片，还可以随时添加内置的 19 张系统监控、Git 状态、Docker、端口监听、番茄钟与看板卡片。</p></div>
+          </details>
+          <details class="faq-item" >
+            <summary>Pulse Hub 如何接入 MCP？外部工具也能连接吗？</summary>
+            <div class="faq-answer"><p>Pulse Hub 内置本地 Streamable HTTP MCP Server（默认 <code>http://127.0.0.1:4820/mcp</code>，Bearer Token 鉴权），提供 32 个涵盖画布交付、ACP 编排、规则、定时与 HITL 审批的工具。所有由 Pulse Hub 启动的 ACP 会话会自动挂载该服务，外部 MCP 客户端也可复制设置页中的配置接入。</p></div>
+          </details>
+          <details class="faq-item" >
+            <summary>我的 API Token 和代码隐私安全吗？</summary>
+            <div class="faq-answer"><p>所有 API 密钥都经 <code>AES-256-GCM</code> 加密保存在本地 SQLite 中，主密钥独立存放；前端和插件脚本永远拿不到明文，仅在底层代理发请求时解析 <code>{{secret:key_name}}</code>。每张卡片默认零权限运行，网络域名与本地命令行均为显式白名单，且屏蔽 <code>169.254.169.254</code> 与裸 Shell。</p></div>
+          </details>
+          <details class="faq-item" >
+            <summary>常驻桌面会不会很耗电或吃 CPU？</summary>
+            <div class="faq-answer"><p>不会。Pulse Hub 设计了严格的 <code>0 FPS</code> 空闲预算：卡片静止后自动停止动画循环（CPU 占用 <code>&lt; 0.5%</code>，GPU <code>0%</code>）；窗口最小化或被遮挡时自动冻结 Worker；共享多路复用子进程在退出或手动断开后可完全释放至 <code>0 MB</code>。</p></div>
+          </details>
+          <details class="faq-item" >
+            <summary>什么是 Living Graph 2.0？</summary>
+            <div class="faq-answer"><p>Living Graph 2.0 是 Pulse Hub 的增量式因果与架构图谱卡片。Agent 可以通过 <code>canvas_graph_patch</code> 以低 Token 成本逐节点更新排查或设计过程，用户可点击任意节点高亮上下游因果路径、按时间线回放演进步骤（1x / 2x），或分叉探索不同方案。</p></div>
+          </details>
+          <details class="faq-item" >
+            <summary>Pulse Hub 收费吗？开源协议是什么？</summary>
+            <div class="faq-answer"><p>Pulse Hub 完全免费开源，采用 <strong>MIT License</strong>。你可以在 GitHub 仓库 <code>One-h/pulse-hub</code> 查看全部源码、提交 Issue 或参与贡献。</p></div>
+          </details>
+        </div>
+        <div class="subpage-cta-box">
+          <div>
+            <h3>还有其他问题？</h3>
+            <p>去 GitHub 提 Issue，或者先看看并行 PR 评审实战指南。</p>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <a href="/guides/parallel-pr-review/" class="btn btn-secondary">查看实战指南</a>
+            <a href="https://github.com/One-h/pulse-hub/issues" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub Issues ↗</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer container">
+      <div class="footer-left">
+        <img src="/assets/icon.webp" alt="Pulse Hub" width="22" height="22" class="footer-icon" loading="lazy" />
+        <span><strong>Pulse Hub</strong> · v0.1.27 · MIT License</span>
+      </div>
+      <div class="footer-links">
+        <a href="/guides/parallel-pr-review/">并行评审指南</a>
+        <a href="/changelog/">更新日志</a>
+        <a href="/faq/">FAQ</a>
+        <a href="https://github.com/One-h/pulse-hub" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/One-h/pulse-hub/blob/main/docs/architecture.md" target="_blank" rel="noopener noreferrer" data-i18n="footer.arch">架构文档</a>
+      </div>
+    </footer>
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+    <script type="module" src="/subpage.js"></script>
+  </body>
+</html>

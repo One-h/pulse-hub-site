@@ -1,0 +1,40 @@
+name: Sync Latest Pulse Hub Release
+
+on:
+  schedule:
+    # Check daily at 04:00 UTC for new One-h/pulse-hub releases
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout pulse-hub-site
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Sync latest release and rebuild SEO pages
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/sync-release.mjs
+
+      - name: Commit and push if updated
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Site is already up to date with the latest release."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          VER=$(node -p 'require("./package.json").version')
+          git add data/releases.json package.json public/
+          git commit -m "chore(release): sync website to v${VER} and update sitemap"
+          git push

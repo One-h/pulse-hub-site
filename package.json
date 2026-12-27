@@ -7,6 +7,8 @@
     "node": ">=22"
   },
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "build:seo": "node scripts/build-pages.mjs",
+    "sync:release": "node scripts/sync-release.mjs"
   }
 }

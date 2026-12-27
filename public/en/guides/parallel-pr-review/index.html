@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en" data-theme="obsidian">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parallel PR Review with Claude Code &amp; Codex — Pulse Hub Guide</title>
+    <meta name="description" content="Stop switching terminal tabs. Learn how to run Claude Code and Codex side by side on the same Pull Request using Pulse Hub ACP sessions, canvas_deliver, and Living Graph 2.0." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="google-site-verification" content="E3gkyeYdw-XpWZ_iKVEf2N0OHUQUzrYU2JhdIn56zmk" />
+    <link rel="canonical" href="https://pulse-hub.cloud.run/en/guides/parallel-pr-review/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://pulse-hub.cloud.run/guides/parallel-pr-review/" />
+    <link rel="alternate" hreflang="en" href="https://pulse-hub.cloud.run/en/guides/parallel-pr-review/" />
+    <link rel="alternate" hreflang="x-default" href="https://pulse-hub.cloud.run/guides/parallel-pr-review/" />
+    <meta property="og:site_name" content="Pulse Hub" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://pulse-hub.cloud.run/en/guides/parallel-pr-review/" />
+    <meta property="og:title" content="Parallel PR Review with Claude Code &amp; Codex — Pulse Hub Guide" />
+    <meta property="og:description" content="Stop switching terminal tabs. Learn how to run Claude Code and Codex side by side on the same Pull Request using Pulse Hub ACP sessions, canvas_deliver, and Living Graph 2.0." />
+    <meta property="og:image" content="https://pulse-hub.cloud.run/assets/og-cover.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="zh_CN" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Parallel PR Review with Claude Code &amp; Codex — Pulse Hub Guide" />
+    <meta name="twitter:description" content="Stop switching terminal tabs. Learn how to run Claude Code and Codex side by side on the same Pull Request using Pulse Hub ACP sessions, canvas_deliver, and Living Graph 2.0." />
+    <meta name="twitter:image" content="https://pulse-hub.cloud.run/assets/og-cover.png" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Parallel PR Review with Claude Code & Codex — Pulse Hub Guide","description":"Stop switching terminal tabs. Learn how to run Claude Code and Codex side by side on the same Pull Request using Pulse Hub ACP sessions, canvas_deliver, and Living Graph 2.0.","datePublished":"2026-12-27","dateModified":"2026-12-27","inLanguage":"en","image":"https://pulse-hub.cloud.run/assets/og-cover.png","author":{"@type":"Organization","name":"Pulse Hub","url":"https://pulse-hub.cloud.run"},"publisher":{"@type":"Organization","name":"Pulse Hub","url":"https://pulse-hub.cloud.run"},"mainEntityOfPage":"https://pulse-hub.cloud.run/en/guides/parallel-pr-review/"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Pulse Hub","item":"https://pulse-hub.cloud.run/en/"},{"@type":"ListItem","position":2,"name":"Parallel PR Review Guide","item":"https://pulse-hub.cloud.run/en/guides/parallel-pr-review/"}]}</script>
+    <link rel="icon" type="image/png" href="/assets/icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-nav">
+      <div class="container nav-inner">
+        <a href="/en/" class="brand">
+          <img src="/assets/icon.webp" alt="Pulse Hub" class="brand-icon" width="28" height="28" />
+          <span class="brand-name">Pulse Hub</span>
+        </a>
+        <nav class="nav-links" aria-label="Primary">
+          <a href="/en/#demo">Demo</a>
+          <a href="/en/guides/parallel-pr-review/">PR Guide</a>
+          <a href="/en/changelog/">Changelog</a>
+          <a href="/en/faq/">FAQ</a>
+          <a href="/en/#download">Download</a>
+        </nav>
+        <div class="nav-actions">
+          <div class="theme-dots" role="group" aria-label="Theme switcher">
+            <button type="button" class="theme-dot is-active" data-theme-set="obsidian" title="Obsidian" aria-label="Obsidian theme"></button>
+            <button type="button" class="theme-dot" data-theme-set="paper" title="Paper" aria-label="Paper theme"></button>
+            <button type="button" class="theme-dot" data-theme-set="slate" title="Nordic Slate" aria-label="Nordic Slate theme"></button>
+            <button type="button" class="theme-dot" data-theme-set="amber" title="Studio Amber" aria-label="Studio Amber theme"></button>
+          </div>
+          <a href="/guides/parallel-pr-review/" class="lang-toggle">中文</a>
+          <a href="https://github.com/One-h/pulse-hub" target="_blank" rel="noopener noreferrer" class="icon-link" aria-label="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"/></svg></a>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="subpage-hero container">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="/en/">Pulse Hub</a><span>/</span><span>Guides</span><span>/</span><span>Parallel PR Review</span>
+        </nav>
+        <h1>Parallel PR Review with Claude Code & Codex</h1>
+        <p class="subpage-lead">Instead of waiting on one agent inside a crowded terminal tab, launch two specialized ACP sessions side by side and compare their versioned canvas deliverables at a glance.</p>
+      </section>
+
+      <section class="subpage-body container">
+        <div class="guide-section">
+          <h2>Why side-by-side canvas review works better</h2>
+          <div class="compare-table-wrap">
+            <table class="compare-table">
+              <thead>
+                <tr>
+                  <th>Dimension</th>
+                  <th>Multiple Terminal Tabs</th>
+                  <th>Pulse Hub</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Comparing findings</td>
+                  <td>Tab-switching and scrolling long stdout</td>
+                  <td>Versioned PR & Rich cards placed side by side</td>
+                </tr>
+                <tr>
+                  <td>Tool-call noise</td>
+                  <td>Grep & diff traces bury final conclusions</td>
+                  <td>Intermediate tool traces collapse automatically</td>
+                </tr>
+                <tr>
+                  <td>Lineage & replay</td>
+                  <td>Lost as soon as tabs close</td>
+                  <td>Visual lineage edges + Living Graph 2.0 replay</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="guide-section">
+          <h2>Three-step workflow</h2>
+          <div class="guide-steps">
+            <div class="guide-step">
+              <div class="guide-step-num">STEP 01</div>
+              <h3>Open your repo and spawn two ACP sessions (⌘N)</h3>
+              <p>Switch to a dedicated PR Review canvas and press ⌘N / Ctrl+N twice with your repo working directory—once for <code>claude</code> and once for <code>codex</code>. Pulse Hub attaches its local MCP server automatically and isolates model preferences per engine.</p>
+            </div>
+            <div class="guide-step">
+              <div class="guide-step-num">STEP 02</div>
+              <h3>Send complementary review prompts</h3>
+              <p>Give each agent a distinct lens—regressions vs. missing tests—and ask them to publish results via <code>canvas_deliver</code> or <code>canvas_graph_patch</code>:</p>
+              <div class="prompt-pair">
+                <div class="code-panel">
+                  <div class="code-panel-head">
+                    <span>Claude Code · Regressions</span>
+                    <button type="button" class="copy-btn" data-copy="Review the diff against main focusing on regression risks, race conditions, and edge cases. Call canvas_deliver (kind: &quot;pr&quot;) to post your findings as a versioned card beside this session.">Copy</button>
+                  </div>
+                  <pre style="white-space:pre-wrap;"><code>Review the diff against main focusing on regression risks, race conditions, and edge cases. Call canvas_deliver (kind: &quot;pr&quot;) to post your findings as a versioned card beside this session.</code></pre>
+                </div>
+                <div class="code-panel">
+                  <div class="code-panel-head">
+                    <span>Codex · Missing Tests</span>
+                    <button type="button" class="copy-btn" data-copy="Audit test coverage for this PR and identify missing unit or integration test cases. Call canvas_deliver or canvas_graph_patch to add the findings directly onto the canvas.">Copy</button>
+                  </div>
+                  <pre style="white-space:pre-wrap;"><code>Audit test coverage for this PR and identify missing unit or integration test cases. Call canvas_deliver or canvas_graph_patch to add the findings directly onto the canvas.</code></pre>
+                </div>
+              </div>
+            </div>
+            <div class="guide-step">
+              <div class="guide-step-num">STEP 03</div>
+              <h3>Cluster layout & one-click closeout</h3>
+              <p>Delivered cards automatically draw lineage edges back to their source session. Click <strong>Cluster</strong> auto-layout to group each session beside its outputs; once merged, use batch closeout to archive finished cards cleanly.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="subpage-cta-box">
+          <div>
+            <h3>Try the PR Review canvas right in your browser</h3>
+            <p>Explore clickable Claude Code & Codex cards plus the Living Graph 2.0 timeline scrubber.</p>
+          </div>
+          <div style="display:flex;gap:10px;flex-wrap:wrap;">
+            <a href="/en/#demo" class="btn btn-secondary">Open Live Demo</a>
+            <a href="/en/#download" class="btn btn-primary">Download v0.1.27</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer container">
+      <div class="footer-left">
+        <img src="/assets/icon.webp" alt="Pulse Hub" width="22" height="22" class="footer-icon" loading="lazy" />
+        <span><strong>Pulse Hub</strong> · v0.1.27 · MIT License</span>
+      </div>
+      <div class="footer-links">
+        <a href="/en/guides/parallel-pr-review/">PR Review Guide</a>
+        <a href="/en/changelog/">Changelog</a>
+        <a href="/en/faq/">FAQ</a>
+        <a href="https://github.com/One-h/pulse-hub" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/One-h/pulse-hub/blob/main/docs/architecture.md" target="_blank" rel="noopener noreferrer" data-i18n="footer.arch">Architecture</a>
+      </div>
+    </footer>
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+    <script type="module" src="/subpage.js"></script>
+  </body>
+</html>

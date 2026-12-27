@@ -19,4 +19,58 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://pulse-hub.cloud.run/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pulse-hub.cloud.run/" />
   </url>
+  <url>
+    <loc>https://pulse-hub.cloud.run/changelog/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pulse-hub.cloud.run/changelog/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pulse-hub.cloud.run/en/changelog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pulse-hub.cloud.run/changelog/" />
+  </url>
+  <url>
+    <loc>https://pulse-hub.cloud.run/en/changelog/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pulse-hub.cloud.run/changelog/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pulse-hub.cloud.run/en/changelog/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pulse-hub.cloud.run/changelog/" />
+  </url>
+  <url>
+    <loc>https://pulse-hub.cloud.run/faq/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pulse-hub.cloud.run/faq/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pulse-hub.cloud.run/en/faq/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pulse-hub.cloud.run/faq/" />
+  </url>
+  <url>
+    <loc>https://pulse-hub.cloud.run/en/faq/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pulse-hub.cloud.run/faq/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pulse-hub.cloud.run/en/faq/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pulse-hub.cloud.run/faq/" />
+  </url>
+  <url>
+    <loc>https://pulse-hub.cloud.run/guides/parallel-pr-review/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pulse-hub.cloud.run/guides/parallel-pr-review/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pulse-hub.cloud.run/en/guides/parallel-pr-review/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pulse-hub.cloud.run/guides/parallel-pr-review/" />
+  </url>
+  <url>
+    <loc>https://pulse-hub.cloud.run/en/guides/parallel-pr-review/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://pulse-hub.cloud.run/guides/parallel-pr-review/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pulse-hub.cloud.run/en/guides/parallel-pr-review/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pulse-hub.cloud.run/guides/parallel-pr-review/" />
+  </url>
 </urlset>
