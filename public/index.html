@@ -4,17 +4,25 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Pulse Hub — 多智能体编排的空间桌面画布</title>
-    <meta
-      name="description"
-      content="Pulse Hub 是一款开源的空间桌面画布，用于本地多智能体（Claude Code、Codex、Antigravity、OpenCode、DSH）并行编排、画布化交付、Living Graph 2.0 与 0 FPS 省电监控。"
-    />
-    <meta property="og:title" content="Pulse Hub — A spatial desktop canvas for multi-agent orchestration" />
-    <meta
-      property="og:description"
-      content="Run local AI agents side by side on a whisper-quiet spatial desktop wall. 19 built-in widgets, 32 MCP tools, 4 Design Token themes, MIT licensed."
-    />
-    <meta property="og:image" content="/assets/theme-obsidian.png" />
+    <meta name="description" content="Pulse Hub 是一款开源的空间桌面画布，用于本地多智能体（Claude Code、Codex、Antigravity、OpenCode、DSH）并行编排、画布化交付、Living Graph 2.0 与 0 FPS 省电监控。" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://pulse-hub.cloud.run/" />
+    <link rel="alternate" hreflang="zh-CN" href="https://pulse-hub.cloud.run/" />
+    <link rel="alternate" hreflang="en" href="https://pulse-hub.cloud.run/en/" />
+    <link rel="alternate" hreflang="x-default" href="https://pulse-hub.cloud.run/" />
+    <meta property="og:site_name" content="Pulse Hub" />
     <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://pulse-hub.cloud.run/" />
+    <meta property="og:title" content="Pulse Hub — 多智能体编排的空间桌面画布" />
+    <meta property="og:description" content="Pulse Hub 是一款开源的空间桌面画布，用于本地多智能体（Claude Code、Codex、Antigravity、OpenCode、DSH）并行编排、画布化交付、Living Graph 2.0 与 0 FPS 省电监控。" />
+    <meta property="og:image" content="https://pulse-hub.cloud.run/assets/theme-obsidian.png" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Pulse Hub — 多智能体编排的空间桌面画布" />
+    <meta name="twitter:description" content="Pulse Hub 是一款开源的空间桌面画布，用于本地多智能体（Claude Code、Codex、Antigravity、OpenCode、DSH）并行编排、画布化交付、Living Graph 2.0 与 0 FPS 省电监控。" />
+    <meta name="twitter:image" content="https://pulse-hub.cloud.run/assets/theme-obsidian.png" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Pulse Hub","description":"Pulse Hub 是一款开源的空间桌面画布，用于本地多智能体（Claude Code、Codex、Antigravity、OpenCode、DSH）并行编排、画布化交付、Living Graph 2.0 与 0 FPS 省电监控。","url":"https://pulse-hub.cloud.run/","applicationCategory":"DeveloperApplication","operatingSystem":"macOS, Windows, Linux","softwareVersion":"0.1.27","license":"https://opensource.org/licenses/MIT","downloadUrl":"https://github.com/One-h/pulse-hub/releases/tag/v0.1.27","codeRepository":"https://github.com/One-h/pulse-hub","screenshot":"https://pulse-hub.cloud.run/assets/theme-obsidian.png","image":"https://pulse-hub.cloud.run/assets/icon.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"inLanguage":"zh-CN","sameAs":["https://github.com/One-h/pulse-hub","https://github.com/One-h/pulse-hub-site"]}</script>
     <link rel="icon" type="image/png" href="/assets/icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -241,8 +249,8 @@
             <h2 data-i18n="showcase.title">来自真实桌面端的动态演示</h2>
             <div class="gif-tabs" role="tablist" id="gif-tabs"></div>
             <div class="gif-caption" id="gif-caption">
-              <h3 id="gif-title"></h3>
-              <p id="gif-desc"></p>
+              <h3 id="gif-title">一键在四种空间布局间切换</h3>
+              <p id="gif-desc">支持 Grid、Masonry、Focus 与按任务簇归组（Cluster），底部 Dock 或 ⌘1–9 直达任意画布，同时自动保留固定与归档卡片。</p>
             </div>
             <a
               href="https://github.com/user-attachments/assets/59de4bee-9124-4075-b378-79fc6d3e8122"
@@ -281,7 +289,346 @@
           </div>
           <div class="filter-tabs" id="widget-filters" role="tablist"></div>
         </div>
-        <div class="widget-grid" id="widget-grid"></div>
+        <div class="widget-grid" id="widget-grid">
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>AI 任务雷达</h3>
+            
+          </div>
+          <p>查看本地 AI 编程工具正在运行与等待确认的任务。</p>
+          <div class="widget-perm">纯本地运行，无需联网</div>
+          <div class="widget-tech">com.pulsehub.agent-radar · schema · agent_monitor · Push</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>Agent 效能复盘</h3>
+            
+          </div>
+          <p>复盘 AI 会话轮次、产物交付与自动路由健康度。</p>
+          <div class="widget-perm">纯本地统计，零权限</div>
+          <div class="widget-tech">com.pulsehub.agent-ops · schema · hub_analytics</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>Git 仓库状态</h3>
+            
+          </div>
+          <p>快速查看本地项目当前分支与未提交改动。</p>
+          <div class="widget-perm">只读本地 Git 状态</div>
+          <div class="widget-tech">com.pulsehub.git-status · schema · local_command: git</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>本机端口监听</h3>
+            
+          </div>
+          <p>一眼看清正在监听的开发端口、进程与 PID。</p>
+          <div class="widget-perm">只读本地端口进程</div>
+          <div class="widget-tech">com.pulsehub.dev-ports · schema · local_command: lsof</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>GitHub 研发巡检</h3>
+            
+          </div>
+          <p>一屏盯住仓库 PR、CI 与 Issue 依赖阻塞。</p>
+          <div class="widget-perm">仅联网访问 GitHub</div>
+          <div class="widget-tech">com.pulsehub.github-dev-watcher · schema · http_poll: api.github.com</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>Actions 构建</h3>
+            
+          </div>
+          <p>盯住仓库最近构建状态、分支与耗时，失败自动提醒。</p>
+          <div class="widget-perm">通过 gh CLI 只读查询</div>
+          <div class="widget-tech">com.pulsehub.gh-actions · schema · local_command: gh</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>Docker 容器</h3>
+            
+          </div>
+          <p>一览本地容器运行状态、镜像与端口映射，异常自动提醒。</p>
+          <div class="widget-perm">只读本地 Docker 状态</div>
+          <div class="widget-tech">com.pulsehub.docker-monitor · schema · local_command: docker</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>Worktree 总览</h3>
+            
+          </div>
+          <p>一览仓库下全部 worktree 路径与分支，识别待清理目录。</p>
+          <div class="widget-perm">只读本地 Git 目录</div>
+          <div class="widget-tech">com.pulsehub.git-worktrees · schema · local_command: git</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>接口存活监控</h3>
+            
+          </div>
+          <p>盯住服务状态码、耗时趋势与连续失败次数，异常即提醒。</p>
+          <div class="widget-perm">仅访问指定监控地址</div>
+          <div class="widget-tech">com.pulsehub.endpoint-uptime · schema · http_poll</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>磁盘与电池</h3>
+            
+          </div>
+          <p>矢量仪表环呈现磁盘剩余空间与电池电量，空间不足提前预警。</p>
+          <div class="widget-perm">读取本地磁盘与电量</div>
+          <div class="widget-tech">com.pulsehub.disk-power · svg · local_command: df, pmset</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>CPU 脉冲雷达</h3>
+            <span class="starter-tag">默认预装</span>
+          </div>
+          <p>实时查看 CPU 占用趋势与高负载波动。</p>
+          <div class="widget-perm">原生本机指标，零联网</div>
+          <div class="widget-tech">com.pulsehub.pulse-radar · canvas-worker · system_metrics · Push</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>系统与延迟指标</h3>
+            <span class="starter-tag">默认预装</span>
+          </div>
+          <p>一眼掌握核心负载、内存占用与响应延迟。</p>
+          <div class="widget-perm">原生本机指标 + 本地探活</div>
+          <div class="widget-tech">com.pulsehub.service-metrics · schema · system_metrics · Push</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>构建与告警动态</h3>
+            
+          </div>
+          <p>汇总构建进度与重要系统告警的时间线。</p>
+          <div class="widget-perm">接收本地推送与提醒</div>
+          <div class="widget-tech">com.pulsehub.webhook-alerts · schema · http_poll · Push</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>快捷指令台</h3>
+            
+          </div>
+          <p>可自定义按钮矩阵，一键运行常用 AI 指令与本地操作。</p>
+          <div class="widget-perm">本地隔离交互面板</div>
+          <div class="widget-tech">com.pulsehub.action-deck · html-sandbox · html-sandbox · bus_publish</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>多时区与倒计时</h3>
+            
+          </div>
+          <p>本地时间、UTC 换算与协作时区对照，加发版倒计时。</p>
+          <div class="widget-perm">纯本地时钟计算</div>
+          <div class="widget-tech">com.pulsehub.world-clock · schema · system_metrics (30s tick)</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>技术资讯速览</h3>
+            
+          </div>
+          <p>定时抓取 Hacker News 热门技术动态，配 AI 三条速读。</p>
+          <div class="widget-perm">仅访问 hn.algolia.com</div>
+          <div class="widget-tech">com.pulsehub.tech-feed · schema · http_poll: hn.algolia.com</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>速记便签本</h3>
+            
+          </div>
+          <p>随手记录灵感与待办，支持分段查看与复制。</p>
+          <div class="widget-perm">纯本地运行，无需联网</div>
+          <div class="widget-tech">com.pulsehub.quick-scratchpad · html-sandbox · bus: notes.updated</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>三列任务看板</h3>
+            
+          </div>
+          <p>用待办、进行中、已完成三列直观管理日常任务。</p>
+          <div class="widget-perm">纯本地运行，无需联网</div>
+          <div class="widget-tech">com.pulsehub.mini-kanban · html-sandbox · bus: kanban.updated</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>专注番茄钟</h3>
+            
+          </div>
+          <p>高对比专注计时表盘，切换专注与休息一目了然。</p>
+          <div class="widget-perm">纯本地运行，无需联网</div>
+          <div class="widget-tech">com.pulsehub.focus-clock · canvas-worker · Push: focus.timer</div>
+        </article>
+        </div>
+          <p>查看本地 AI 编程工具正在运行与等待确认的任务。</p>
+          <div class="widget-perm">纯本地运行，无需联网</div>
+          <div class="widget-tech">com.pulsehub.agent-radar · schema · agent_monitor · Push</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>Agent 效能复盘</h3>
+            
+          </div>
+          <p>复盘 AI 会话轮次、产物交付与自动路由健康度。</p>
+          <div class="widget-perm">纯本地统计，零权限</div>
+          <div class="widget-tech">com.pulsehub.agent-ops · schema · hub_analytics</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>Git 仓库状态</h3>
+            
+          </div>
+          <p>快速查看本地项目当前分支与未提交改动。</p>
+          <div class="widget-perm">只读本地 Git 状态</div>
+          <div class="widget-tech">com.pulsehub.git-status · schema · local_command: git</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>本机端口监听</h3>
+            
+          </div>
+          <p>一眼看清正在监听的开发端口、进程与 PID。</p>
+          <div class="widget-perm">只读本地端口进程</div>
+          <div class="widget-tech">com.pulsehub.dev-ports · schema · local_command: lsof</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>GitHub 研发巡检</h3>
+            
+          </div>
+          <p>一屏盯住仓库 PR、CI 与 Issue 依赖阻塞。</p>
+          <div class="widget-perm">仅联网访问 GitHub</div>
+          <div class="widget-tech">com.pulsehub.github-dev-watcher · schema · http_poll: api.github.com</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>Actions 构建</h3>
+            
+          </div>
+          <p>盯住仓库最近构建状态、分支与耗时，失败自动提醒。</p>
+          <div class="widget-perm">通过 gh CLI 只读查询</div>
+          <div class="widget-tech">com.pulsehub.gh-actions · schema · local_command: gh</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>Docker 容器</h3>
+            
+          </div>
+          <p>一览本地容器运行状态、镜像与端口映射，异常自动提醒。</p>
+          <div class="widget-perm">只读本地 Docker 状态</div>
+          <div class="widget-tech">com.pulsehub.docker-monitor · schema · local_command: docker</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>Worktree 总览</h3>
+            
+          </div>
+          <p>一览仓库下全部 worktree 路径与分支，识别待清理目录。</p>
+          <div class="widget-perm">只读本地 Git 目录</div>
+          <div class="widget-tech">com.pulsehub.git-worktrees · schema · local_command: git</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>接口存活监控</h3>
+            
+          </div>
+          <p>盯住服务状态码、耗时趋势与连续失败次数，异常即提醒。</p>
+          <div class="widget-perm">仅访问指定监控地址</div>
+          <div class="widget-tech">com.pulsehub.endpoint-uptime · schema · http_poll</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>磁盘与电池</h3>
+            
+          </div>
+          <p>矢量仪表环呈现磁盘剩余空间与电池电量，空间不足提前预警。</p>
+          <div class="widget-perm">读取本地磁盘与电量</div>
+          <div class="widget-tech">com.pulsehub.disk-power · svg · local_command: df, pmset</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>CPU 脉冲雷达</h3>
+            <span class="starter-tag">默认预装</span>
+          </div>
+          <p>实时查看 CPU 占用趋势与高负载波动。</p>
+          <div class="widget-perm">原生本机指标，零联网</div>
+          <div class="widget-tech">com.pulsehub.pulse-radar · canvas-worker · system_metrics · Push</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>系统与延迟指标</h3>
+            <span class="starter-tag">默认预装</span>
+          </div>
+          <p>一眼掌握核心负载、内存占用与响应延迟。</p>
+          <div class="widget-perm">原生本机指标 + 本地探活</div>
+          <div class="widget-tech">com.pulsehub.service-metrics · schema · system_metrics · Push</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>构建与告警动态</h3>
+            
+          </div>
+          <p>汇总构建进度与重要系统告警的时间线。</p>
+          <div class="widget-perm">接收本地推送与提醒</div>
+          <div class="widget-tech">com.pulsehub.webhook-alerts · schema · http_poll · Push</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>快捷指令台</h3>
+            
+          </div>
+          <p>可自定义按钮矩阵，一键运行常用 AI 指令与本地操作。</p>
+          <div class="widget-perm">本地隔离交互面板</div>
+          <div class="widget-tech">com.pulsehub.action-deck · html-sandbox · html-sandbox · bus_publish</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>多时区与倒计时</h3>
+            
+          </div>
+          <p>本地时间、UTC 换算与协作时区对照，加发版倒计时。</p>
+          <div class="widget-perm">纯本地时钟计算</div>
+          <div class="widget-tech">com.pulsehub.world-clock · schema · system_metrics (30s tick)</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>技术资讯速览</h3>
+            
+          </div>
+          <p>定时抓取 Hacker News 热门技术动态，配 AI 三条速读。</p>
+          <div class="widget-perm">仅访问 hn.algolia.com</div>
+          <div class="widget-tech">com.pulsehub.tech-feed · schema · http_poll: hn.algolia.com</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>速记便签本</h3>
+            
+          </div>
+          <p>随手记录灵感与待办，支持分段查看与复制。</p>
+          <div class="widget-perm">纯本地运行，无需联网</div>
+          <div class="widget-tech">com.pulsehub.quick-scratchpad · html-sandbox · bus: notes.updated</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>三列任务看板</h3>
+            
+          </div>
+          <p>用待办、进行中、已完成三列直观管理日常任务。</p>
+          <div class="widget-perm">纯本地运行，无需联网</div>
+          <div class="widget-tech">com.pulsehub.mini-kanban · html-sandbox · bus: kanban.updated</div>
+        </article>
+        <article class="widget-card">
+          <div class="widget-card-top">
+            <h3>专注番茄钟</h3>
+            
+          </div>
+          <p>高对比专注计时表盘，切换专注与休息一目了然。</p>
+          <div class="widget-perm">纯本地运行，无需联网</div>
+          <div class="widget-tech">com.pulsehub.focus-clock · canvas-worker · Push: focus.timer</div>
+        </article>
+        </div>
       </section>
 
       <section class="section container" id="mcp">
@@ -296,7 +643,164 @@
           </div>
         </div>
 
-        <div class="mcp-grid" id="mcp-grid"></div>
+        <div class="mcp-grid" id="mcp-grid">
+        <article class="mcp-card">
+          <div class="mcp-card-head">
+            <h3>画布上下文、交付与图谱</h3>
+            <span class="mcp-count">5 个</span>
+          </div>
+          <p>读取画布上下文与语言；交付并增量更新 5 类产物及 Living Graph 因果图谱。</p>
+          <div class="tool-chips">
+            <code>canvas_context</code><code>canvas_deliver</code><code>canvas_rich_patch</code><code>canvas_graph_patch</code><code>canvas_graph_read</code>
+          </div>
+        </article>
+        <article class="mcp-card">
+          <div class="mcp-card-head">
+            <h3>多 Agent ACP 编排</h3>
+            <span class="mcp-count">7 个</span>
+          </div>
+          <p>跨画布发现会话、读取时间线、带谱系派生子会话、排队发指令与归档清理。</p>
+          <div class="tool-chips">
+            <code>acp_list</code><code>acp_read</code><code>acp_spawn</code><code>acp_send</code><code>acp_cancel</code><code>acp_archive</code><code>acp_delete</code>
+          </div>
+        </article>
+        <article class="mcp-card">
+          <div class="mcp-card-head">
+            <h3>自动化与通知规则</h3>
+            <span class="mcp-count">3 个</span>
+          </div>
+          <p>热更新确定性事件路由规则，支持持续时长、冷却与去重并自动派单给 ACP 会话。</p>
+          <div class="tool-chips">
+            <code>rule_list</code><code>rule_upsert</code><code>rule_delete</code>
+          </div>
+        </article>
+        <article class="mcp-card">
+          <div class="mcp-card-head">
+            <h3>壁钟定时触发器</h3>
+            <span class="mcp-count">3 个</span>
+          </div>
+          <p>管理每日、工作日、5 字段 Cron 或唤醒一次的本地定时触发器。</p>
+          <div class="tool-chips">
+            <code>schedule_list</code><code>schedule_upsert</code><code>schedule_delete</code>
+          </div>
+        </article>
+        <article class="mcp-card">
+          <div class="mcp-card-head">
+            <h3>人机协同收件箱 (HITL)</h3>
+            <span class="mcp-count">2 个</span>
+          </div>
+          <p>发起阻塞式 confirm / choice / form 审批卡，或幂等更新状态进度卡。</p>
+          <div class="tool-chips">
+            <code>ui_ask</code><code>ui_present</code>
+          </div>
+        </article>
+        <article class="mcp-card">
+          <div class="mcp-card-head">
+            <h3>卡片包管理</h3>
+            <span class="mcp-count">6 个</span>
+          </div>
+          <p>读取卡片包、在真实沙箱中试跑校验、写入更新、导出 .pulsewidget 与确认删除。</p>
+          <div class="tool-chips">
+            <code>widget_list</code><code>widget_read</code><code>widget_verify</code><code>widget_write</code><code>widget_export</code><code>widget_delete</code>
+          </div>
+        </article>
+        <article class="mcp-card">
+          <div class="mcp-card-head">
+            <h3>画布与布局管理</h3>
+            <span class="mcp-count">4 个</span>
+          </div>
+          <p>管理多画布、坐标尺寸与视口固定态，触发 Grid / Masonry / Focus / Cluster 布局。</p>
+          <div class="tool-chips">
+            <code>canvas_list</code><code>canvas_create</code><code>canvas_layout</code><code>canvas_auto_layout</code>
+          </div>
+        </article>
+        <article class="mcp-card">
+          <div class="mcp-card-head">
+            <h3>事件总线检查</h3>
+            <span class="mcp-count">2 个</span>
+          </div>
+          <p>列出活跃事件主题并检视脱敏后的近期事件样本。</p>
+          <div class="tool-chips">
+            <code>topic_list</code><code>topic_inspect</code>
+          </div>
+        </article>
+        </div>
+          <p>读取画布上下文与语言；交付并增量更新 5 类产物及 Living Graph 因果图谱。</p>
+          <div class="tool-chips">
+            <code>canvas_context</code><code>canvas_deliver</code><code>canvas_rich_patch</code><code>canvas_graph_patch</code><code>canvas_graph_read</code>
+          </div>
+        </article>
+        <article class="mcp-card">
+          <div class="mcp-card-head">
+            <h3>多 Agent ACP 编排</h3>
+            <span class="mcp-count">7 个</span>
+          </div>
+          <p>跨画布发现会话、读取时间线、带谱系派生子会话、排队发指令与归档清理。</p>
+          <div class="tool-chips">
+            <code>acp_list</code><code>acp_read</code><code>acp_spawn</code><code>acp_send</code><code>acp_cancel</code><code>acp_archive</code><code>acp_delete</code>
+          </div>
+        </article>
+        <article class="mcp-card">
+          <div class="mcp-card-head">
+            <h3>自动化与通知规则</h3>
+            <span class="mcp-count">3 个</span>
+          </div>
+          <p>热更新确定性事件路由规则，支持持续时长、冷却与去重并自动派单给 ACP 会话。</p>
+          <div class="tool-chips">
+            <code>rule_list</code><code>rule_upsert</code><code>rule_delete</code>
+          </div>
+        </article>
+        <article class="mcp-card">
+          <div class="mcp-card-head">
+            <h3>壁钟定时触发器</h3>
+            <span class="mcp-count">3 个</span>
+          </div>
+          <p>管理每日、工作日、5 字段 Cron 或唤醒一次的本地定时触发器。</p>
+          <div class="tool-chips">
+            <code>schedule_list</code><code>schedule_upsert</code><code>schedule_delete</code>
+          </div>
+        </article>
+        <article class="mcp-card">
+          <div class="mcp-card-head">
+            <h3>人机协同收件箱 (HITL)</h3>
+            <span class="mcp-count">2 个</span>
+          </div>
+          <p>发起阻塞式 confirm / choice / form 审批卡，或幂等更新状态进度卡。</p>
+          <div class="tool-chips">
+            <code>ui_ask</code><code>ui_present</code>
+          </div>
+        </article>
+        <article class="mcp-card">
+          <div class="mcp-card-head">
+            <h3>卡片包管理</h3>
+            <span class="mcp-count">6 个</span>
+          </div>
+          <p>读取卡片包、在真实沙箱中试跑校验、写入更新、导出 .pulsewidget 与确认删除。</p>
+          <div class="tool-chips">
+            <code>widget_list</code><code>widget_read</code><code>widget_verify</code><code>widget_write</code><code>widget_export</code><code>widget_delete</code>
+          </div>
+        </article>
+        <article class="mcp-card">
+          <div class="mcp-card-head">
+            <h3>画布与布局管理</h3>
+            <span class="mcp-count">4 个</span>
+          </div>
+          <p>管理多画布、坐标尺寸与视口固定态，触发 Grid / Masonry / Focus / Cluster 布局。</p>
+          <div class="tool-chips">
+            <code>canvas_list</code><code>canvas_create</code><code>canvas_layout</code><code>canvas_auto_layout</code>
+          </div>
+        </article>
+        <article class="mcp-card">
+          <div class="mcp-card-head">
+            <h3>事件总线检查</h3>
+            <span class="mcp-count">2 个</span>
+          </div>
+          <p>列出活跃事件主题并检视脱敏后的近期事件样本。</p>
+          <div class="tool-chips">
+            <code>topic_list</code><code>topic_inspect</code>
+          </div>
+        </article>
+        </div>
       </section>
 
       <section class="section container" id="download">
@@ -305,7 +809,110 @@
           <p data-i18n="download.subtitle">最新版本 v0.1.27，支持 macOS 与 Windows 预编译安装包，或从源码构建全平台运行。</p>
         </div>
 
-        <div class="download-grid" id="download-grid"></div>
+        <div class="download-grid" id="download-grid">
+        <article class="dl-card is-primary">
+          <div>
+            <div class="dl-os">macOS</div>
+            <div class="dl-arch">Apple Silicon (M1–M4)</div>
+            <div class="dl-note">推荐用于 Apple 芯片 Mac</div>
+          </div>
+          <div class="dl-actions">
+            <a href="https://github.com/One-h/pulse-hub/releases/download/v0.1.27/Pulse-Hub_0.1.27_aarch64.dmg" target="_blank" rel="noopener noreferrer" class="dl-btn" id="dl-mac-arm">
+              下载
+            </a>
+            
+          </div>
+        </article>
+        <article class="dl-card ">
+          <div>
+            <div class="dl-os">macOS</div>
+            <div class="dl-arch">Intel (x86_64)</div>
+            <div class="dl-note">适用于 Intel 芯片 Mac</div>
+          </div>
+          <div class="dl-actions">
+            <a href="https://github.com/One-h/pulse-hub/releases/download/v0.1.27/Pulse-Hub_0.1.27_x64.dmg" target="_blank" rel="noopener noreferrer" class="dl-btn" id="dl-mac-x64">
+              下载
+            </a>
+            
+          </div>
+        </article>
+        <article class="dl-card ">
+          <div>
+            <div class="dl-os">Windows</div>
+            <div class="dl-arch">x64 NSIS (.exe)</div>
+            <div class="dl-note">同时提供 MSI 企业安装包</div>
+          </div>
+          <div class="dl-actions">
+            <a href="https://github.com/One-h/pulse-hub/releases/download/v0.1.27/Pulse-Hub_0.1.27_x64-setup.exe" target="_blank" rel="noopener noreferrer" class="dl-btn" id="dl-win-exe">
+              下载
+            </a>
+            <a href="https://github.com/One-h/pulse-hub/releases/download/v0.1.27/Pulse-Hub_0.1.27_x64_en-US.msi" target="_blank" rel="noopener noreferrer" class="dl-alt">MSI ↗</a>
+          </div>
+        </article>
+        <article class="dl-card ">
+          <div>
+            <div class="dl-os">Linux</div>
+            <div class="dl-arch">From Source</div>
+            <div class="dl-note">v0.1.27 暂未提供预编译包</div>
+          </div>
+          <div class="dl-actions">
+            <a href="#build-source"  class="dl-btn" id="dl-linux">
+              查看源码命令 ↓
+            </a>
+            
+          </div>
+        </article>
+        </div>
+            <div class="dl-arch">Apple Silicon (M1–M4)</div>
+            <div class="dl-note">推荐用于 Apple 芯片 Mac</div>
+          </div>
+          <div class="dl-actions">
+            <a href="https://github.com/One-h/pulse-hub/releases/download/v0.1.27/Pulse-Hub_0.1.27_aarch64.dmg" target="_blank" rel="noopener noreferrer" class="dl-btn" id="dl-mac-arm">
+              下载
+            </a>
+            
+          </div>
+        </article>
+        <article class="dl-card ">
+          <div>
+            <div class="dl-os">macOS</div>
+            <div class="dl-arch">Intel (x86_64)</div>
+            <div class="dl-note">适用于 Intel 芯片 Mac</div>
+          </div>
+          <div class="dl-actions">
+            <a href="https://github.com/One-h/pulse-hub/releases/download/v0.1.27/Pulse-Hub_0.1.27_x64.dmg" target="_blank" rel="noopener noreferrer" class="dl-btn" id="dl-mac-x64">
+              下载
+            </a>
+            
+          </div>
+        </article>
+        <article class="dl-card ">
+          <div>
+            <div class="dl-os">Windows</div>
+            <div class="dl-arch">x64 NSIS (.exe)</div>
+            <div class="dl-note">同时提供 MSI 企业安装包</div>
+          </div>
+          <div class="dl-actions">
+            <a href="https://github.com/One-h/pulse-hub/releases/download/v0.1.27/Pulse-Hub_0.1.27_x64-setup.exe" target="_blank" rel="noopener noreferrer" class="dl-btn" id="dl-win-exe">
+              下载
+            </a>
+            <a href="https://github.com/One-h/pulse-hub/releases/download/v0.1.27/Pulse-Hub_0.1.27_x64_en-US.msi" target="_blank" rel="noopener noreferrer" class="dl-alt">MSI ↗</a>
+          </div>
+        </article>
+        <article class="dl-card ">
+          <div>
+            <div class="dl-os">Linux</div>
+            <div class="dl-arch">From Source</div>
+            <div class="dl-note">v0.1.27 暂未提供预编译包</div>
+          </div>
+          <div class="dl-actions">
+            <a href="#build-source"  class="dl-btn" id="dl-linux">
+              查看源码命令 ↓
+            </a>
+            
+          </div>
+        </article>
+        </div>
 
         <div class="install-note">
           <strong data-i18n="download.unsignedTitle">未签名构建首次启动说明</strong>
@@ -343,7 +950,40 @@ pnpm tauri build</code></pre>
             <div class="code-panel-head">
               <span data-i18n="shortcuts.title">常用快捷键</span>
             </div>
-            <ul class="shortcuts-list" id="shortcuts-list"></ul>
+            <ul class="shortcuts-list" id="shortcuts-list">
+            <li>
+              <span>打开全局命令面板（搜索画布、会话、产物与操作）</span>
+              <kbd>⌘K / Ctrl+K</kbd>
+            </li>
+            <li>
+              <span>新建并行 ACP 会话卡（记忆目录、引擎与模型默认）</span>
+              <kbd>⌘N / Ctrl+N</kbd>
+            </li>
+            <li>
+              <span>直达或循环切换多个空间画布</span>
+              <kbd>⌘1–9 / ⌘[ ]</kbd>
+            </li>
+            <li>
+              <span>一键适应视口，平滑框选全部可见卡片</span>
+              <kbd>Shift+1</kbd>
+            </li>
+            <li>
+              <span>呼出 Quick Capture 极速捕获栏（仅按下时读取一次剪贴板）</span>
+              <kbd>⌥⇧P / Alt+Shift+P</kbd>
+            </li>
+            <li>
+              <span>从屏幕四边滑出抽屉画布（可自定义）</span>
+              <kbd>⌘⌥←/→/↑/↓</kbd>
+            </li>
+            <li>
+              <span>打开或关闭设置</span>
+              <kbd>⌘, / Ctrl+,</kbd>
+            </li>
+            <li>
+              <span>在任意位置强制平移画布</span>
+              <kbd>Space + 拖拽</kbd>
+            </li>
+            </ul>
           </div>
         </div>
       </section>

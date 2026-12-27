@@ -131,7 +131,7 @@ const I18N = {
   },
 };
 
-let lang = 'zh';
+let lang = window.location.pathname.startsWith('/en') ? 'en' : 'zh';
 let activeTheme = (() => {
   try {
     const saved = localStorage.getItem('pulse-hub:theme-id');
@@ -327,7 +327,7 @@ function renderShortcuts() {
     (s) => `
     <li>
       <span>${lang === 'zh' ? s.zh : s.en}</span>
-      <kbd>${s.keys}</kbd>
+      <kbd>${lang === 'zh' ? s.keys : (s.keysEn || s.keys)}</kbd>
     </li>`
   ).join('');
 }
@@ -360,10 +360,18 @@ document.querySelectorAll('.theme-dot').forEach((d) => {
 });
 
 // Language toggle
-document.getElementById('lang-toggle').addEventListener('click', () => {
+function toggleLanguage() {
   lang = lang === 'zh' ? 'en' : 'zh';
+  try {
+    const nextPath = lang === 'en' ? '/en/' : '/';
+    if (window.location.pathname !== nextPath) {
+      window.history.replaceState(null, '', nextPath + window.location.hash);
+    }
+  } catch {}
   applyI18n();
-});
+}
+
+document.getElementById('lang-toggle').addEventListener('click', toggleLanguage);
 
 // Developer mode toggle
 document.getElementById('demo-dev-toggle').addEventListener('click', (e) => {
@@ -400,7 +408,7 @@ function getPaletteCommands() {
     { group: 'Theme', zh: '主题：Paper (纸感浅色)', en: 'Theme: Paper (Daylight)', run: () => setTheme('paper') },
     { group: 'Theme', zh: '主题：Nordic Slate (冷灰青绿)', en: 'Theme: Nordic Slate (Teal)', run: () => setTheme('slate') },
     { group: 'Theme', zh: '主题：Studio Amber (暖调琥珀)', en: 'Theme: Studio Amber (Amber)', run: () => setTheme('amber') },
-    { group: 'Lang', zh: '切换语言为 English', en: 'Switch language to 简体中文', run: () => { lang = lang === 'zh' ? 'en' : 'zh'; applyI18n(); } },
+    { group: 'Lang', zh: '切换语言为 English', en: 'Switch language to 简体中文', run: toggleLanguage },
     { group: 'Jump', zh: '前往：19 张内置卡片', en: 'Jump to: 19 Built-In Widgets', run: () => (location.hash = '#widgets') },
     { group: 'Jump', zh: '前往：32 个 MCP 工具', en: 'Jump to: 32 MCP Tools', run: () => (location.hash = '#mcp') },
     { group: 'Jump', zh: '前往：下载 v0.1.27', en: 'Jump to: Download v0.1.27', run: () => (location.hash = '#download') },

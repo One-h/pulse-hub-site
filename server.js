@@ -25,6 +25,7 @@ const MIME_TYPES = {
   '.ico': 'image/x-icon',
   '.woff2': 'font/woff2',
   '.txt': 'text/plain; charset=utf-8',
+  '.xml': 'application/xml; charset=utf-8',
 };
 
 function sendFile(req, res, filePath, isHtml = false) {
@@ -86,9 +87,24 @@ const server = http.createServer((req, res) => {
     return;
   }
 
-  if (fs.existsSync(candidate) && fs.statSync(candidate).isFile()) {
-    sendFile(req, res, candidate, path.extname(candidate).toLowerCase() === '.html');
+  if (decodedPath === '/en') {
+    res.writeHead(301, { Location: '/en/' });
+    res.end();
     return;
+  }
+
+  if (fs.existsSync(candidate)) {
+    const stat = fs.statSync(candidate);
+    if (stat.isDirectory()) {
+      const idx = path.join(candidate, 'index.html');
+      if (fs.existsSync(idx) && fs.statSync(idx).isFile()) {
+        sendFile(req, res, idx, true);
+        return;
+      }
+    } else if (stat.isFile()) {
+      sendFile(req, res, candidate, path.extname(candidate).toLowerCase() === '.html');
+      return;
+    }
   }
 
   // Fallback to index.html for clean client-side routes without extension

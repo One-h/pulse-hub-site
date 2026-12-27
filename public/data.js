@@ -444,5 +444,5 @@ export const SHORTCUTS = [
   { keys: '⌥⇧P / Alt+Shift+P', zh: '呼出 Quick Capture 极速捕获栏（仅按下时读取一次剪贴板）', en: 'Quick Capture bar (one-shot clipboard read)' },
   { keys: '⌘⌥←/→/↑/↓', zh: '从屏幕四边滑出抽屉画布（可自定义）', en: 'Directional edge summon drawers' },
   { keys: '⌘, / Ctrl+,', zh: '打开或关闭设置', en: 'Open / close Settings' },
-  { keys: 'Space + 拖拽', zh: '在任意位置强制平移画布', en: 'Override canvas pan from anywhere' },
+  { keys: 'Space + 拖拽', keysEn: 'Space + Drag', zh: '在任意位置强制平移画布', en: 'Override canvas pan from anywhere' },
 ];
