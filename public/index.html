@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="obsidian">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pulse Hub — 多智能体编排的空间桌面画布</title>
+    <meta
+      name="description"
+      content="Pulse Hub 是一款开源的空间桌面画布，用于本地多智能体（Claude Code、Codex、Antigravity、OpenCode、DSH）并行编排、画布化交付、Living Graph 2.0 与 0 FPS 省电监控。"
+    />
+    <meta property="og:title" content="Pulse Hub — A spatial desktop canvas for multi-agent orchestration" />
+    <meta
+      property="og:description"
+      content="Run local AI agents side by side on a whisper-quiet spatial desktop wall. 19 built-in widgets, 32 MCP tools, 4 Design Token themes, MIT licensed."
+    />
+    <meta property="og:image" content="/assets/theme-obsidian.png" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/png" href="/assets/icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-nav" id="site-nav">
+      <div class="container nav-inner">
+        <a href="#top" class="brand" id="nav-brand">
+          <img src="/assets/icon.png" alt="Pulse Hub" class="brand-icon" width="28" height="28" />
+          <span class="brand-name">Pulse Hub</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Primary">
+          <a href="#demo" data-i18n="nav.demo">在线体验</a>
+          <a href="#features" data-i18n="nav.features">核心能力</a>
+          <a href="#widgets" data-i18n="nav.widgets">卡片库</a>
+          <a href="#mcp" data-i18n="nav.mcp">MCP 工具</a>
+          <a href="#download" data-i18n="nav.download">下载</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button type="button" class="cmd-trigger" id="cmd-trigger" aria-label="Open Command Palette">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="7" />
+              <path d="m20 20-3.5-3.5" />
+            </svg>
+            <span class="cmd-label" data-i18n="nav.search">命令面板</span>
+            <kbd>⌘K</kbd>
+          </button>
+
+          <div class="theme-dots" role="group" aria-label="Theme switcher">
+            <button type="button" class="theme-dot is-active" data-theme-set="obsidian" title="Obsidian" aria-label="Obsidian theme"></button>
+            <button type="button" class="theme-dot" data-theme-set="paper" title="Paper" aria-label="Paper theme"></button>
+            <button type="button" class="theme-dot" data-theme-set="slate" title="Nordic Slate" aria-label="Nordic Slate theme"></button>
+            <button type="button" class="theme-dot" data-theme-set="amber" title="Studio Amber" aria-label="Studio Amber theme"></button>
+          </div>
+
+          <button type="button" class="lang-toggle" id="lang-toggle" aria-label="Toggle language">EN</button>
+
+          <a
+            href="https://github.com/One-h/pulse-hub"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="icon-link"
+            id="nav-github"
+            aria-label="GitHub repository"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2Z"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero container">
+        <div class="hero-copy">
+          <h1 data-i18n="hero.title">把多智能体协作，<br />铺展在空间桌面画布上</h1>
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            在本地并排编排 Claude Code、Codex、Antigravity、OpenCode 与 DSH。告别反复切终端与翻聊天记录，让结构化交付卡、因果图谱和实时指标安静驻留在桌面。
+          </p>
+
+          <div class="hero-cta">
+            <a href="#download" class="btn btn-primary" id="hero-download-btn">
+              <span data-i18n="hero.ctaDownload">下载 v0.1.27</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 5v14m0 0-6-6m6 6 6-6" />
+              </svg>
+            </a>
+            <a href="#demo" class="btn btn-secondary" id="hero-demo-btn" data-i18n="hero.ctaDemo">进入交互画布</a>
+            <a href="https://github.com/One-h/pulse-hub" target="_blank" rel="noopener noreferrer" class="btn btn-ghost" id="hero-repo-btn">
+              <span>GitHub</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <div class="brew-bar" role="group" aria-label="Homebrew install command">
+            <span class="brew-prefix">$</span>
+            <code id="brew-command">brew install --cask One-h/tap/pulse-hub</code>
+            <button type="button" class="copy-btn" data-copy="brew install --cask One-h/tap/pulse-hub" id="copy-brew-btn" data-i18n="common.copy">复制</button>
+          </div>
+
+          <div class="hero-meta">
+            <span>MIT License</span>
+            <span class="meta-sep">·</span>
+            <span>macOS (Apple Silicon / Intel) &amp; Windows</span>
+            <span class="meta-sep">·</span>
+            <span data-i18n="hero.metaStats">19 张内置卡片 · 32 个 MCP 工具 · 待机 0 FPS</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="demo-section container" id="demo">
+        <div class="demo-shell">
+          <div class="demo-topbar">
+            <div class="demo-hub-pill">
+              <img src="/assets/icon.png" alt="" width="18" height="18" class="demo-mini-icon" />
+              <span class="demo-hub-title">Pulse Hub</span>
+              <span class="demo-canvas-chip" id="demo-active-canvas-label">默认画布</span>
+            </div>
+
+            <div class="demo-controls">
+              <button type="button" class="demo-action-btn is-accent" id="demo-push-btn">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M13 2 3 14h7l-1 8 10-12h-7l1-8Z" />
+                </svg>
+                <span data-i18n="demo.push">模拟 Push 脉冲</span>
+              </button>
+
+              <button type="button" class="demo-action-btn" id="demo-dev-toggle" aria-pressed="false">
+                <span class="dev-dot"></span>
+                <span data-i18n="demo.devMode">开发者模式</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="demo-viewport" id="demo-viewport" aria-label="Interactive Pulse Hub Canvas Demo">
+            <div class="demo-stage" id="demo-stage">
+              <svg class="demo-edges" id="demo-edges" aria-hidden="true"></svg>
+              <div class="demo-cards" id="demo-cards"></div>
+            </div>
+            <div class="demo-hint" id="demo-hint" data-i18n="demo.hint">
+              拖拽卡片标题栏移动（20px 网格吸附）· 拖拽空白处平移 · 试试右下角自动布局或 ⌘K
+            </div>
+          </div>
+
+          <div class="demo-dock">
+            <div class="dock-group dock-canvases" role="tablist" aria-label="Canvases">
+              <button type="button" class="dock-btn is-active" data-canvas="main" role="tab" aria-selected="true" id="canvas-tab-main">
+                <span class="dock-num">1</span>
+                <span data-i18n="demo.canvasMain">默认画布</span>
+              </button>
+              <button type="button" class="dock-btn" data-canvas="pr" role="tab" aria-selected="false" id="canvas-tab-pr">
+                <span class="dock-num">2</span>
+                <span data-i18n="demo.canvasPr">PR 并行评审</span>
+              </button>
+              <button type="button" class="dock-btn" data-canvas="radar" role="tab" aria-selected="false" id="canvas-tab-radar">
+                <span class="dock-num">3</span>
+                <span data-i18n="demo.canvasRadar">专注雷达</span>
+              </button>
+            </div>
+
+            <div class="dock-group dock-layouts" aria-label="Auto layouts">
+              <button type="button" class="dock-pill" data-layout="grid" data-i18n="demo.layoutGrid">网格</button>
+              <button type="button" class="dock-pill" data-layout="masonry" data-i18n="demo.layoutMasonry">瀑布</button>
+              <button type="button" class="dock-pill" data-layout="focus" data-i18n="demo.layoutFocus">聚焦</button>
+              <button type="button" class="dock-pill" data-layout="cluster" data-i18n="demo.layoutCluster">任务簇</button>
+            </div>
+
+            <div class="dock-group dock-zoom" aria-label="Zoom controls">
+              <button type="button" class="zoom-btn" id="zoom-out" aria-label="Zoom out">−</button>
+              <span class="zoom-readout" id="zoom-readout">100%</span>
+              <button type="button" class="zoom-btn" id="zoom-in" aria-label="Zoom in">+</button>
+              <button type="button" class="dock-pill" id="zoom-fit" data-i18n="demo.fit">适应视口</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="features">
+        <div class="section-head">
+          <h2 data-i18n="features.title">为并行 AI 工作流而设计</h2>
+          <p data-i18n="features.subtitle">把「常驻桌面监控墙」与「本地多智能体编排画布」融为一体，不喧哗，不抢焦点。</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-item">
+            <div class="feature-num">01</div>
+            <h3 data-i18n="features.f1Title">多 Agent 并行编排</h3>
+            <p data-i18n="features.f1Desc">
+              同时以画布卡片运行 Claude Code、Codex、Antigravity、OpenCode 与 DSH（支持自定义 ACP）。按 ⌘N 极速创建，自动记住目录与分引擎模型设置，工具调用默认折叠保持清爽。
+            </p>
+            <div class="feature-tags">
+              <span>claude</span><span>codex</span><span>agy</span><span>opencode</span><span>dsh</span>
+            </div>
+          </article>
+
+          <article class="feature-item">
+            <div class="feature-num">02</div>
+            <h3 data-i18n="features.f2Title">画布化交付与因果图谱</h3>
+            <p data-i18n="features.f2Desc">
+              Agent 调用 canvas_deliver 后，评审、指标和架构不再埋没在聊天流里，而是化作带版本号的 Rich 卡片（18 种积木）、PR 评审卡、交互 HTML 与可回放的 Living Graph 2.0 因果图谱。
+            </p>
+            <div class="feature-tags">
+              <span>rich</span><span>graph 2.0</span><span>pr</span><span>html</span><span>markdown</span>
+            </div>
+          </article>
+
+          <article class="feature-item">
+            <div class="feature-num">03</div>
+            <h3 data-i18n="features.f3Title">事件总线、规则与定时</h3>
+            <p data-i18n="features.f3Desc">
+              统一汇入 Webhook Push、本机指标、HTTP 轮询与白名单 CLI。用确定性规则（持续时长 / 冷却 / 去重）和壁钟定时触发器驱动系统提醒、边缘滑出或自动派单给指定会话。
+            </p>
+            <div class="feature-tags">
+              <span>Push</span><span>Cron</span><span>HITL ui_ask</span><span>Quick Capture ⌥⇧P</span>
+            </div>
+          </article>
+
+          <article class="feature-item">
+            <div class="feature-num">04</div>
+            <h3 data-i18n="features.f4Title">严格沙箱与 0 FPS 省电</h3>
+            <p data-i18n="features.f4Desc">
+              卡片包默认零权限，密钥经 AES-256-GCM 加密保存在本地，不进入前端与插件脚本。静止态强制降至 0 FPS（CPU &lt; 0.5%），窗口隐藏自动冻结动效，不拖累笔记本续航。
+            </p>
+            <div class="feature-tags">
+              <span>0 FPS Idle</span><span>AES-256-GCM</span><span>.pulsewidget</span><span>Deny-by-default</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="showcase">
+        <div class="showcase-split">
+          <div class="showcase-left">
+            <h2 data-i18n="showcase.title">来自真实桌面端的动态演示</h2>
+            <div class="gif-tabs" role="tablist" id="gif-tabs"></div>
+            <div class="gif-caption" id="gif-caption">
+              <h3 id="gif-title"></h3>
+              <p id="gif-desc"></p>
+            </div>
+            <a
+              href="https://github.com/user-attachments/assets/59de4bee-9124-4075-b378-79fc6d3e8122"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-link"
+              data-i18n="showcase.videoLink"
+            >观看 30s 高清无声产品演示 ↗</a>
+          </div>
+          <div class="showcase-right">
+            <div class="media-frame">
+              <img src="/assets/demo-layout-canvas.gif" alt="Pulse Hub live demo" id="gif-preview" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="themes">
+        <div class="section-head split-head">
+          <div>
+            <h2 data-i18n="themes.title">4 套 Design Token 主题</h2>
+            <p data-i18n="themes.subtitle">点击切换整站与所有画布卡片的实时配色，并预览桌面端实拍。</p>
+          </div>
+          <div class="theme-switcher" id="theme-switcher" role="tablist"></div>
+        </div>
+        <div class="media-frame theme-preview-frame">
+          <img src="/assets/theme-obsidian.png" alt="Pulse Hub theme preview" id="theme-preview-img" />
+        </div>
+      </section>
+
+      <section class="section container" id="widgets">
+        <div class="section-head split-head">
+          <div>
+            <h2 data-i18n="widgets.title">19 张内置卡片，开箱即用</h2>
+            <p data-i18n="widgets.subtitle">首次启动预装 CPU 脉冲雷达与系统延迟指标，任意卡片均可导出为 .pulsewidget 分享。</p>
+          </div>
+          <div class="filter-tabs" id="widget-filters" role="tablist"></div>
+        </div>
+        <div class="widget-grid" id="widget-grid"></div>
+      </section>
+
+      <section class="section container" id="mcp">
+        <div class="section-head split-head">
+          <div>
+            <h2 data-i18n="mcp.title">32 个内置 MCP 工具</h2>
+            <p data-i18n="mcp.subtitle">覆盖画布交付、多 Agent 编排、规则与定时、HITL 审批与卡片管理，默认挂载于本地服务。</p>
+          </div>
+          <div class="endpoint-pill">
+            <code>http://127.0.0.1:4820/mcp</code>
+            <button type="button" class="copy-btn" data-copy="http://127.0.0.1:4820/mcp" data-i18n="common.copy">复制</button>
+          </div>
+        </div>
+
+        <div class="mcp-grid" id="mcp-grid"></div>
+      </section>
+
+      <section class="section container" id="download">
+        <div class="section-head">
+          <h2 data-i18n="download.title">安装与快速开始</h2>
+          <p data-i18n="download.subtitle">最新版本 v0.1.27，支持 macOS 与 Windows 预编译安装包，或从源码构建全平台运行。</p>
+        </div>
+
+        <div class="download-grid" id="download-grid"></div>
+
+        <div class="install-note">
+          <strong data-i18n="download.unsignedTitle">未签名构建首次启动说明</strong>
+          <p data-i18n="download.unsignedBody">
+            Pulse Hub 当前尚未通过 Apple 公证。仅在信任发布者并核对 SHA256SUMS.txt 后继续安装。macOS 首次启动可在「系统设置 → 隐私与安全性」点击「仍要打开」；Windows 可在 SmartScreen 弹窗点击「更多信息 → 仍要运行」。
+          </p>
+          <div class="install-links">
+            <a href="https://github.com/One-h/pulse-hub/releases/download/v0.1.27/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">SHA256SUMS.txt ↗</a>
+            <a href="https://github.com/One-h/pulse-hub/releases" target="_blank" rel="noopener noreferrer" data-i18n="download.allReleases">全部历史版本 ↗</a>
+            <a href="https://github.com/One-h/homebrew-tap" target="_blank" rel="noopener noreferrer">Homebrew Tap ↗</a>
+          </div>
+        </div>
+
+        <div class="dual-panel" id="build-source">
+          <div class="code-panel">
+            <div class="code-panel-head">
+              <span data-i18n="download.sourceTitle">从源码构建与运行</span>
+              <button type="button" class="copy-btn" data-copy="git clone https://github.com/One-h/pulse-hub.git && cd pulse-hub && pnpm install && pnpm dev" data-i18n="common.copy">复制</button>
+            </div>
+            <pre><code>git clone https://github.com/One-h/pulse-hub.git
+cd pulse-hub
+pnpm install
+
+# 启动前端开发服务
+pnpm dev
+
+# 另一终端启动桌面端
+cargo run --manifest-path src-tauri/Cargo.toml
+
+# 或构建生产安装包
+pnpm tauri build</code></pre>
+          </div>
+
+          <div class="shortcuts-panel">
+            <div class="code-panel-head">
+              <span data-i18n="shortcuts.title">常用快捷键</span>
+            </div>
+            <ul class="shortcuts-list" id="shortcuts-list"></ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer container">
+      <div class="footer-left">
+        <img src="/assets/icon.png" alt="Pulse Hub" width="22" height="22" class="footer-icon" />
+        <span><strong>Pulse Hub</strong> · v0.1.27 · MIT License</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/One-h/pulse-hub" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/One-h/pulse-hub/blob/main/docs/architecture.md" target="_blank" rel="noopener noreferrer" data-i18n="footer.arch">架构文档</a>
+        <a href="https://github.com/One-h/pulse-hub/blob/main/docs/protocol-spec.md" target="_blank" rel="noopener noreferrer" data-i18n="footer.protocol">协议规范</a>
+        <a href="https://github.com/One-h/pulse-hub/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer" data-i18n="footer.contrib">参与贡献</a>
+      </div>
+    </footer>
+
+    <div class="palette-backdrop" id="palette-backdrop" hidden>
+      <div class="palette-modal" role="dialog" aria-modal="true" aria-label="Command Palette">
+        <div class="palette-input-wrap">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" />
+          </svg>
+          <input type="text" id="palette-input" autocomplete="off" placeholder="搜索画布、布局、主题或快捷操作…" />
+          <kbd>Esc</kbd>
+        </div>
+        <ul class="palette-results" id="palette-results"></ul>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

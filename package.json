@@ -1,0 +1,12 @@
+{
+  "name": "pulse-hub-site",
+  "private": true,
+  "version": "0.1.27",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js"
+  }
+}
